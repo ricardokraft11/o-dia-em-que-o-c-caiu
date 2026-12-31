@@ -1,0 +1,71 @@
+As palavras que os jornais trocaram
+===================================
+
+Holanda ou Países Baixos, Estado Islâmico ou Daesh: que palavra os jornais portugueses usaram em
+cada ano, contada nas páginas que o Arquivo.pt guardou.
+
+Os trechos vêm de páginas que o Arquivo.pt guardou entre 2006 e 2026.
+
+COMO LER
+
+Arquivos CSV em UTF-8, com vírgula entre as colunas e ponto nos decimais. Datas em AAAA-MM-DD.
+Um trecho é a palavra com as três vizinhas de cada lado. Em cada jornal, conta uma vez só, no dia em
+que aparece pela primeira vez.
+Os anos de 2008, 2025 e 2026 estão incompletos. As páginas de 2008 são quase todas de janeiro a
+março e de outubro; as de 2025, de janeiro; as de 2026, de abril a setembro.
+Para saber quanto a conta erra, 460 trechos sorteados foram classificados um a um por modelos de
+linguagem, em duas leituras separadas. Na mais severa, 442 estavam certos.
+
+anos.csv
+--------
+Os trechos de cada par, ano a ano.
+440 linhas
+
+  par: nome curto do par; o mesmo do endereço da página
+  primeira: a primeira palavra
+  segunda: a segunda
+  ano: ano em que a página foi guardada
+  trechos_primeira: trechos com a primeira palavra
+  trechos_segunda: trechos com a segunda
+
+jornais.csv
+-----------
+Os trechos de cada par, jornal a jornal, e o veredito.
+600 linhas
+
+  par: nome curto do par; o mesmo do endereço da página
+  primeira: a primeira palavra
+  segunda: a segunda
+  jornal: nome do jornal, rádio, televisão ou site
+  trechos_primeira: trechos com a primeira palavra
+  trechos_segunda: trechos com a segunda
+  veredito: o que se pode dizer desse jornal, por extenso
+  tipo: datado = trocou, e sabem-se os dias; intervalo = trocou, entre as duas datas; trocou =
+      trocou, sem data que se possa dizer; nao = não trocou; misto = usa as duas, ou não se pode
+      dizer; pouco = poucos trechos
+  de: começo do intervalo da troca, quando há data
+  ate: fim do intervalo
+
+contratar_despedir.csv
+----------------------
+As notícias com um número de pessoas contratadas ou despedidas. Uma linha por notícia; a mesma
+notícia em vários jornais é uma linha só.
+631 linhas
+
+  verbo: contratar ou despedir
+  dia: dia em que a primeira página foi guardada
+  numero: quantas pessoas, como está na notícia
+  parte_colaboradores: de 0 a 1, a parte dos jornais que escreveu colaboradores
+  jornais_trabalhadores: os que escreveram trabalhadores, funcionários ou empregados
+  jornais_colaboradores: os que escreveram colaboradores
+
+COMO CITAR
+
+Macêdo, Ricardo. As palavras que os jornais trocaram. 2026.
+https://ortografia.kraftlabs.dev/palavras/. Dados: Arquivo.pt.
+
+LICENÇA
+
+Pode usar, com crédito: as medidas e as tabelas têm a licença CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/deed.pt). Os trechos de jornal continuam a ser de quem
+os escreveu.

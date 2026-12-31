@@ -1,0 +1,186 @@
+O dia em que o c caiu
+=====================
+
+A data em que cada jornal português trocou acção por ação, medida nas páginas que o Arquivo.pt
+guardou.
+
+Páginas guardadas pelo Arquivo.pt, de 2006 a 2026. Recolha entre 22/12/2026 e 23/12/2026.
+
+COMO LER
+
+Arquivos CSV em UTF-8, com vírgula entre as colunas e ponto nos decimais. Datas sem barras: 20120101
+é 1 de janeiro de 2012.
+Um trecho é a palavra com as três anteriores e as três seguintes. Em cada casa, conta uma vez só, no
+dia em que aparece pela primeira vez.
+Grafia anterior é a que valia em Portugal antes do Acordo Ortográfico de 1990; grafia nova é a do
+Acordo.
+
+viradas.csv
+-----------
+A data de cada casa e o intervalo. Uma linha por casa.
+52 linhas
+
+  casa: nome curto da casa, usado em todas as tabelas
+  nome: nome por extenso
+  tipo: jornal, revista, rádio e TV, Estado, universidade e outros
+  grupo: dono na época, quando se sabe
+  situacao: adotou; adotou, com oscilações; manteve a grafia anterior; usa as duas (dicionário);
+      nasceu na grafia nova
+  ultima_captura_anterior: véspera: último dia com páginas guardadas antes da mudança
+  primeira_captura_nova: primeiro dia com páginas guardadas depois da mudança
+  intervalo_de: começo do intervalo de 95%
+  intervalo_ate: fim do intervalo de 95%
+  dia_da_semana: o de primeira_captura_nova
+  nova_90_dias_antes: fração dos trechos na grafia nova nos 90 dias anteriores, de 0 a 1
+  trechos_antes: trechos contados nesses 90 dias. No Jornal Económico, os trechos dos 90 dias de
+      cada lado vêm também de 1.139 páginas extras, que não estão em paginas_lidas nem nas outras
+      tabelas
+  nova_90_dias_depois: a mesma fração nos 90 dias seguintes
+  trechos_depois: trechos contados nesses 90 dias
+  paginas_lidas: páginas da casa lidas em todo o período
+  dias_com_dados: dias com pelo menos um trecho contado
+  nova_por_ano: 2012:98%(577) quer dizer: em 2012, 98% de 577 trechos na grafia nova. Só anos com 10
+      trechos ou mais
+
+viradas_sensibilidade.csv
+-------------------------
+As datas refeitas com outros métodos. Em cada coluna, a primeira data na grafia nova com aquela
+variação.
+31 linhas
+
+  casa: nome curto da casa; o nome por extenso está em viradas.csv
+  intervalo_de: começo do intervalo publicado
+  intervalo_ate: fim do intervalo publicado
+  tudo: o cálculo principal
+  so_capas_e_seccoes: só páginas iniciais e páginas de secção
+  so_artigos: só artigos
+  sem_as_10_mais_comuns: sem as 10 palavras mais comuns
+  sem_as_30_mais_comuns: sem as 30 mais comuns
+  so_as_30_mais_comuns: só as 30 mais comuns
+  metade_A_do_lexico: metade das palavras, sorteada
+  metade_B_do_lexico: a outra metade
+  sem_grafias_discutidas: sem as palavras em que a pronúncia varia, como aspecto e recepção
+  peso_maximo_por_dia_10: cada dia pesa no máximo 10 trechos (no cálculo principal, 40)
+  peso_maximo_por_dia_200: cada dia pesa no máximo 200 trechos
+
+anuncios.csv
+------------
+O que cada casa anunciou, ou o que se noticiou sobre ela.
+28 linhas
+
+  casa: nome curto da casa; o nome por extenso está em viradas.csv
+  nome: nome por extenso
+  data_do_anuncio: dia, mês ou ano do anúncio
+  data_prometida: data dada para a mudança; vazio, se não havia
+  citacao: as palavras do anúncio, tal como estão na página guardada
+  origem: quem o disse
+  url: a página no Arquivo.pt
+
+paginas_por_casa_e_mes.csv
+--------------------------
+Páginas e trechos, casa a casa, mês a mês.
+7.438 linhas
+
+  casa: nome curto da casa; o nome por extenso está em viradas.csv
+  mes: ano e mês, AAAAMM
+  paginas_lidas: páginas lidas nesse mês; a mesma página, guardada mais de uma vez no mesmo dia,
+      conta uma vez
+  paginas_com_palavra_sensivel: páginas com pelo menos uma palavra que o Acordo muda, fora dos menus
+  so_grafia_anterior: dessas, as que só têm a grafia anterior
+  so_grafia_nova: as que só têm a nova
+  as_duas: as que têm as duas
+  trechos_grafia_anterior: trechos novos nesse mês, na grafia anterior
+  trechos_grafia_nova: trechos novos nesse mês, na grafia nova
+  menu_grafia_anterior: páginas com a grafia anterior em menus ou rodapés, que não entram na conta
+  menu_grafia_nova: páginas com a grafia nova em menus ou rodapés
+
+palavras_por_casa_e_ano.csv
+---------------------------
+Cada palavra com 40 trechos ou mais, por casa e por ano. Aqui os menus entram, uma vez só.
+Universidades, partidos, dicionários e o Jornal de Angola ficam de fora.
+98.345 linhas
+
+  anterior: a palavra na grafia anterior
+  nova: a palavra na grafia nova; no tipo «não muda», a forma sem a consoante
+  tipo: muda; dupla, quando Portugal aceita as duas formas; não muda, quando a consoante se ouve e
+      fica
+  casa: nome curto da casa; o nome por extenso está em viradas.csv
+  ano: ano
+  trechos_grafia_anterior: trechos com a forma da coluna «anterior»
+  trechos_grafia_nova: trechos com a forma da coluna «nova»
+
+publico_duas_leituras.csv
+-------------------------
+Os trechos do Público e do P3 na grafia nova, desde 2009, com a origem que lhes deram duas leituras
+automáticas, feitas em separado por modelos de linguagem.
+771 linhas
+
+  id: identificador do trecho
+  casa: publico ou p3
+  instante: momento em que a página foi guardada, AAAAMMDDhhmmss
+  palavra: a palavra na grafia nova
+  primeira_leitura: origem do trecho na primeira leitura
+  segunda_leitura: origem do trecho na segunda
+  concordam: sim, se as duas deram a mesma origem
+  contexto: o texto à volta da palavra, tal como está na página, com e-mails e telefones trocados
+      por […]
+  url: a página no Arquivo.pt
+
+amostra_200.csv
+---------------
+Duzentos trechos sorteados, cem em cada grafia, para saber quanto a conta erra. Foram classificados
+um a um por modelos de linguagem, em duas leituras separadas. O veredito é o da primeira.
+200 linhas
+
+  n: número do trecho
+  casa: nome curto da casa; o nome por extenso está em viradas.csv
+  grafia: a, anterior; n, nova
+  palavra_anterior: a palavra na grafia anterior
+  forma: a forma que está na página
+  instante: momento em que a página foi guardada, AAAAMMDDhhmmss
+  tipo_de_pagina: capa, página inicial; secao, página de secção; artigo
+  data_declarada: data que o artigo traz, AAAAMMDD
+  contexto: o texto à volta, com a palavra entre « »
+  endereco: endereço original
+  ligacao: a página no Arquivo.pt
+  veredito: certo ou erro
+  observacao: etiqueta, citação ou comentário de leitor, quando é o caso
+
+notas_por_casa.csv
+------------------
+As notas de rodapé sobre o Acordo que alguns textos traziam.
+13 linhas
+
+  casa: nome curto da casa; o nome por extenso está em viradas.csv
+  nota: o que a nota diz: escrito ao abrigo do Acordo, ou segundo a antiga ortografia
+  paginas: páginas com a nota
+  atribuem_o_acordo_a_lusa: dessas, as que dizem «aplicado pela agência Lusa»
+  com_Lusa_perto: as que têm a palavra Lusa perto da nota
+  primeira_captura: dia da mais antiga
+  ultima_captura: dia da mais recente
+  corpo_grafia_anterior: palavras na grafia anterior no texto que vem antes da nota
+  corpo_grafia_nova: palavras na grafia nova no mesmo texto
+  artigos_lidos_depois_da_ultima: artigos da casa lidos depois da última nota
+
+pares.csv
+---------
+As duas formas de cada palavra, tiradas das listas do Projecto Natura, da Universidade do Minho.
+14.452 linhas
+
+  anterior: grafia anterior ao Acordo
+  nova: grafia do Acordo
+  regra: o que muda, por exemplo «ct>t»; «hífen» quando é o hífen
+  nova_ja_existia_com_outro_sentido: sim, quando a forma nova já era outra palavra, como «ato», de
+      atar; essas não entram na conta
+  estado: par, quando a forma anterior desaparece; «grafia dupla ou inalterada», quando continua
+      aceita
+
+COMO CITAR
+
+Macêdo, Ricardo. O dia em que o c caiu. 2026. https://ortografia.kraftlabs.dev/. Dados: Arquivo.pt.
+
+LICENÇA
+
+Pode usar, com crédito: o texto, as medidas e as tabelas desta página têm a licença CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/deed.pt). Os trechos de jornal continuam a ser de quem
+os escreveu.
