@@ -1,0 +1,40 @@
+B081	CON	1	texto sobre centenário da FCUP no P3 com "Destacamos"; pode ser parceiro universitário, redação ou agenda
+B082	CIT	3	
+B083	VID	3	
+B084	OPI	3	
+B085	VID	3	
+B086	LEI	3	
+B087	AGE	1	manchete regional nas Últimas com estilo de despacho da Lusa; sem assinatura pode ser RED
+B088	AGE	3	
+B089	OPI	3	
+B090	NOM	3	
+B091	NOM	3	
+B092	RED	2	
+B093	VID	3	
+B094	OPI	3	
+B095	OPI	3	
+B096	AO	3	
+B097	NOM	2	
+B098	CIT	1	expressão entre aspas em manchete de última hora; pode ser citação de comunicado do Governo ou Lusa
+B099	OPI	1	título em Ecosfera com tom de ensaio/opinião; sem texto nem assinatura pode ser RED, OPI ou CON
+B100	OPI	3	
+B101	OPI	3	
+B102	VID	1	legenda de foto na capa com "activistas" na grafia antiga; "Ártico" é lapso em topónimo (VID/NOM)
+B103	RED	2	
+B104	RED	2	
+B105	OPI	3	
+B106	AO	3	
+B107	ESC	3	
+B108	OPI	3	
+B109	ESC	3	
+B110	LEI	3	
+B111	RED	1	título de notícia desportiva em "Seguinte"; pode ser redação ou despacho da Lusa
+B112	NOM	3	
+B113	VID	3	
+B114	OPI	3	
+B115	ERR	1	"óticas de som" é o adjetivo auditivo (não "ópticas"), dentro de texto sobre o Acordo (ERR/AO)
+B116	LEI	3	
+B117	LEI	3	
+B118	RED	3	
+B119	AGE	1	título regional nas Últimas às 01:17 com estilo de despacho da Lusa; pode ser AGE ou RED
+B120	RED	2	

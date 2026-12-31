@@ -1,0 +1,19 @@
+@font-face{font-family:Cartaz;src:url(letras/ArchivoCartaz.ttf)}
+@font-face{font-family:Titulo;src:url(letras/ArchivoTitulo.ttf)}
+@font-face{font-family:Manchete;src:url(letras/ArchivoManchete.ttf)}
+@font-face{font-family:Nota;src:url(letras/ArchivoNota.ttf)}
+@font-face{font-family:NotaForte;src:url(letras/ArchivoNotaForte.ttf)}
+@font-face{font-family:Texto;src:url(letras/NewsTexto.ttf)}
+@font-face{font-family:Forte;src:url(letras/NewsForte.ttf)}
+@font-face{font-family:Italico;src:url(letras/NewsItalico.ttf)}
+@font-face{font-family:Jornal;src:url(letras/NewsManchete.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font:11pt/1.28 Texto;color:#000}
+b,strong{font-family:Forte;font-weight:normal}
+i,em{font-family:Italico;font-style:normal}
+table{border-collapse:collapse;width:100%}
+td,th{font-weight:normal;text-align:left;vertical-align:baseline}
+h2{font:15.5pt/1 Titulo}
+.topo{border-top:.7pt solid #000;padding-top:2.1mm;position:relative}
+.topo .modo{position:absolute;right:0;top:2.7mm;font:10pt/1 Nota}
+.nota{font:10pt/1.25 Nota}

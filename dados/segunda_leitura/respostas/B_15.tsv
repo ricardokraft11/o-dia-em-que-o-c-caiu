@@ -1,0 +1,40 @@
+B561	RED	1	título de notícia de Sociedade na capa; pode ser lapso da redação ou despacho da Lusa
+B562	LEI	3	
+B563	AGE	3	
+B564	OPI	3	
+B565	LEI	3	
+B566	ESC	3	
+B567	OPI	3	
+B568	AGE	3	
+B569	AGN	3	
+B570	OPI	3	
+B571	OPI	3	
+B572	AGE	3	
+B573	CIT	2	
+B574	RED	1	palavra entre aspas na mesma notícia de B126 que já misturava grafias; fronteira RED/CIT/AGE
+B575	ESC	3	
+B576	NOM	3	
+B577	AO	3	
+B578	CON	3	
+B579	AO	3	
+B580	OPI	3	
+B581	NOM	3	
+B582	RED	1	notícia desportiva no P3 sem assinatura; pode ser redação do P3 ou despacho da Lusa
+B583	OPI	3	
+B584	NOM	3	
+B585	OPI	3	
+B586	LEI	3	
+B587	SER	3	
+B588	NOM	3	
+B589	SER	3	
+B590	OPI	2	
+B591	OPI	3	
+B592	SER	2	
+B593	OPI	3	
+B594	ERR	2	
+B595	RED	2	
+B596	OPI	2	
+B597	LEI	3	
+B598	AGE	1	notícia local sobre Viseu com fala entre aspas em estilo da Lusa; pode ser AGE, CIT ou RED
+B599	CON	3	
+B600	RED	3	

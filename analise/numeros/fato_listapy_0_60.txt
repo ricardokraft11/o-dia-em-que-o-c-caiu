@@ -1,0 +1,7 @@
+3 Counter({'nunca': 2, 'depois': 1})
+0 n econo 0602 e o concumiam numa angústia assassina Que «fato» devo hoje envergar Estará sol de manhã
+1 n econo 0607 rificar se o portfólio encontrado está de «fato» alinhado com o negócio da empresa e
+2 d negoc 2108 cias em destaque Ramalho Parlamento criou «fatos» e verdades alternativas O presidente do
+antes {'facto': 3256, 'fato: facto': 18, 'fato: roupa': 268, 'fato: trocadilho': 1} | «fato» por «facto»: 18 de 3274 = 0.55%
+depois {'facto': 2125, 'fato: roupa': 336, 'fato: facto': 30, 'fato: trocadilho': 3} | «fato» por «facto»: 30 de 2155 = 1.39%
+nunca {'facto': 1414, 'fato: roupa': 54, 'fato: facto': 7} | «fato» por «facto»: 7 de 1421 = 0.49%

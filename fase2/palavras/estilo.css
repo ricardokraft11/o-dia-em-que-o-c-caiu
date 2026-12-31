@@ -1,0 +1,271 @@
+@font-face{font-family:Archivo;src:url(fontes/archivo.woff2) format("woff2");font-weight:300 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Campo;src:url(fontes/archivo.woff2) format("woff2");font-weight:300 900;font-stretch:62% 125%;font-display:swap;ascent-override:106%;descent-override:26%;line-gap-override:0%}      /* a mesma Archivo, com a altura declarada maior: o navegador corta o texto de um campo por essa altura, e o acento da maiúscula passava dela */
+@font-face{font-family:Newsreader;src:url(fontes/newsreader.woff2) format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
+@font-face{font-family:Newsreader;src:url(fontes/newsreader-italica.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+
+:root{
+  --papel:#fbfcfd; --tinta:#000; --ciano:#00aeef; --cinza:#5d666e; --fio:#c3cbd1;
+  --margem:16px; --titulo:Archivo,"Arial Narrow",Arial,sans-serif; --corpo:Newsreader,Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--papel);color:var(--tinta);font:400 19px/1.45 var(--corpo);font-optical-sizing:auto;overflow-x:clip}
+main{padding:0 var(--margem) 72px;max-width:1680px;margin:0 auto}
+ul{list-style:none}
+a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+i,cite{font-style:italic}
+.js #tabelas,.js .so-js{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* ---- a primeira tela: título, frase, figura; o que vem depois espreita em baixo ---- */
+.ecra{display:flex;flex-direction:column}
+.js .ecra{height:calc(100vh - 80px);height:calc(100svh - 80px);min-height:600px;max-height:1240px}
+h1{font:500 15px/1.25 var(--titulo);font-stretch:112%;border-top:1px solid var(--tinta);margin-top:12px;padding-top:8px}
+.frases{display:grid;margin:8px 0 6px}
+.lido{font:400 13px/20px var(--titulo);font-stretch:92%;white-space:nowrap;overflow:hidden;font-variant-numeric:tabular-nums}
+.lido i{font-style:normal;font-weight:650}      /* esta linha é pequena: a palavra citada vai em mais forte, não inclinada */
+#leitura{margin-bottom:4px}
+#legenda,.pe{font:400 13px/18px var(--titulo);font-stretch:92%;margin-top:7px;text-wrap:pretty}
+#legenda i,.pe i{font-style:normal;font-weight:650}
+.frases>*{grid-area:1/1}
+#frase{align-self:end}
+#frase,#verbos h2{font:400 21px/1.3 var(--corpo);text-wrap:pretty}
+#medidas{display:grid;visibility:hidden;font-size:21px;line-height:1.3;text-wrap:pretty}
+#medidas p{grid-area:1/1}
+.js:not(.pronto) #frase{visibility:hidden}
+.quadro{display:none;position:relative}
+.js .quadro{display:block;flex:1;min-height:0}
+canvas{display:block;-webkit-tap-highlight-color:transparent;font:400 12px/1 var(--titulo)}
+
+/* ---- o que a palavra quer dizer, os avisos, e os outros pares ---- */
+.abaixo{display:grid;gap:26px;margin-top:22px}
+.nota{font-size:17px;line-height:1.42;max-width:36em}
+.nota p+p{margin-top:.35em}
+.portas{margin-top:12px;max-width:36em}
+.portas a{padding:11px 0}
+#pares{font-family:var(--titulo);font-size:23px;font-weight:500;font-stretch:82%;line-height:1.15}
+#pares li+li{margin-top:10px}
+#pares span{display:block;font:italic 400 19px/1 var(--corpo);color:var(--cinza)}
+#pares a{display:inline-block;min-height:44px;padding:9px 0 0;margin-right:.75em;text-decoration:underline 1px var(--cinza);text-underline-offset:.2em}
+#pares a::before{content:attr(data-t);display:block;height:0;overflow:hidden;visibility:hidden;font-weight:800}
+#pares b{font-weight:inherit;white-space:nowrap}
+#pares a:hover,#pares a[aria-current]{text-decoration:underline 4px var(--tinta)}
+#pares a[aria-current]{font-weight:800}
+
+/* ---- contratar e despedir ---- */
+#verbos{margin-top:96px;border-top:1px solid var(--tinta);padding-top:12px}
+#verbos h2{margin-bottom:26px}
+h3{font:500 23px/1.1 var(--titulo);font-stretch:82%}
+.verbo{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:20px 0 6px}
+.barra{height:clamp(84px,13svh,120px)}
+.barra canvas,.quadro canvas{cursor:pointer}
+#verbos .pe{margin-top:14px}
+#verbos .nota{margin-top:44px}
+table{border-collapse:collapse;font:400 15px/1.3 var(--titulo);font-variant-numeric:tabular-nums;margin:10px 0 40px}
+caption{text-align:left;font-weight:600;padding-bottom:6px}
+th,td{text-align:right;padding:4px 0 4px 20px;border-top:1px solid var(--fio);font-weight:400}
+th:first-child{text-align:left;padding-left:0}
+
+/* a mesma notícia, duas palavras: as manchetes uma sobre a outra */
+#verbos .mesma{font:700 27px/1.08 var(--titulo);font-stretch:84%;margin:72px 0 4px}
+.casos li{border-top:1px solid var(--tinta);padding:9px 0 0;margin-top:26px}
+.casos summary{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;cursor:pointer;list-style:none;text-decoration:underline 1px;text-underline-offset:.18em}
+.casos summary::-webkit-details-marker{display:none}
+.casos details[open] summary{display:none}
+.quando{font:400 14px/1.4 var(--titulo);font-stretch:108%;margin-bottom:8px}
+blockquote{display:grid;margin-bottom:14px}
+blockquote p{font:400 25px/1.12 var(--titulo);font-stretch:78%;text-wrap:pretty}
+blockquote b{font-weight:900}
+b.n{color:var(--ciano)}
+cite{font-size:17px;order:-1}
+cite a{display:inline-block;padding:14px 0 6px}
+
+@media (min-width:760px){
+  :root{--margem:40px}
+  canvas{font-size:14px}
+  .frases{margin:12px 0 10px}
+  #frase,#medidas,#verbos h2{text-wrap:balance}
+  .lido{font-size:15px;font-stretch:100%}
+  #leitura{margin-bottom:6px}
+  #legenda,.pe{font-size:15px;line-height:20px;font-stretch:100%;margin-top:9px}
+  #frase,#medidas,#verbos h2{font-size:clamp(26px,2.3vw,34px);line-height:1.24}
+  .js .ecra{height:calc(100vh - 66px);height:calc(100svh - 66px)}
+  .abaixo{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;margin-top:26px}
+  .abaixo nav{grid-area:1/1}
+  .abaixo .nota{grid-area:1/2}
+  .nota{margin-top:9px}
+  #pares{font-size:25px}
+  #verbos{margin-top:132px}
+  h3{font-size:30px}
+  .verbo{margin:26px 0 8px}
+  .barra{height:clamp(120px,21svh,210px)}
+  #verbos .mesma{font-size:clamp(30px,3vw,44px);margin-top:110px}
+  .casos li{margin-top:40px}
+  blockquote{grid-template-columns:170px minmax(0,1fr);align-items:baseline}
+  blockquote p{font-size:clamp(28px,2.7vw,40px)}
+  cite{font-size:19px}
+}
+@media (min-width:1100px){
+  .abaixo{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:48px}
+  #pares li{display:grid;grid-template-columns:8.5rem minmax(0,1fr);align-items:baseline}
+  #pares li+li{margin-top:2px}
+}
+
+/* ---- o que só serve com JavaScript, e o que só se ouve ---- */
+html:not(.js) .com-js{display:none}
+.so{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+button,input,select{font:inherit;color:inherit;background:none;border:0;border-radius:0;padding:0;margin:0}
+button{cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;text-align:left}
+button:hover{text-decoration-thickness:2px}
+button:disabled{color:var(--cinza);text-decoration:none;cursor:default}
+[hidden]{display:none!important}
+
+/* ---- as secções de baixo ---- */
+#reguas,#jornal,#suas,#medida{margin-top:96px;border-top:1px solid var(--tinta);padding-top:12px}
+.mesma{font:700 27px/1.08 var(--titulo);font-stretch:84%;text-wrap:balance}
+.mesma i{font-style:normal}
+.resumo{max-width:36em;margin-top:8px;text-wrap:pretty}
+
+/* ---- as réguas: um traço por trecho ---- */
+.chave{font:500 15px/1.3 var(--titulo);margin:12px 0 4px;display:flex;flex-wrap:wrap;gap:2px 22px}
+.chave span::before{content:"";display:inline-block;width:3px;height:.95em;margin-right:8px;vertical-align:-.12em;background:var(--tinta)}
+.chave .n::before{background:var(--ciano)}
+.datas{font:400 15px/1.35 var(--titulo);font-stretch:88%;margin:4px 0 6px;max-width:46em;text-wrap:pretty}
+.datas b{font-weight:400;white-space:nowrap}
+.datas:empty{display:none}
+.reguas td b{font-weight:700}
+table.reguas{display:block;margin:0;font-size:15px;line-height:1.25}
+.reguas thead,.reguas tbody{display:block}
+.reguas thead{position:sticky;top:0;z-index:1;background:var(--papel);padding:10px 0 5px}
+.reguas tr{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 16px;align-items:baseline}
+.reguas th,.reguas td{border:0;padding:0;text-align:left;font-weight:400}
+.reguas thead th:not(.anos){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.reguas .anos{position:relative;height:16px;grid-column:1/-1}
+.anos i{position:absolute;font:400 13px/16px var(--titulo);font-variant-numeric:tabular-nums;color:var(--cinza)}
+.reguas tbody tr{padding:9px 0 6px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.reguas tbody th{font-weight:600;font-stretch:88%}
+.reguas tbody td:last-child{grid-area:1/2;text-align:right;color:var(--cinza);font-size:14px;font-stretch:86%;text-wrap:balance}
+#jornal .reguas tr{grid-template-columns:minmax(0,1fr)}
+#jornal .reguas tbody td:last-child{grid-area:2/1;text-align:left}
+#jornal .reguas tbody td:nth-child(2){grid-area:3/1}
+.reguas tbody .trocou td:last-child{color:inherit}
+.reguas tbody td:nth-child(2){grid-area:2/1/auto/-1}
+.fita{height:28px;margin-top:4px;touch-action:pan-y}
+.fita canvas{width:100%;height:100%}
+.fita.vazia{background:linear-gradient(var(--fio),var(--fio)) 0 50%/100% 1px no-repeat}
+.reguas a{text-decoration-color:var(--fio)}
+.reguas .grupo{display:block;cursor:default;padding:0}
+.reguas tbody .grupo th{display:block;font-weight:700;font-stretch:92%;font-size:17px;padding:14px 0 4px}
+.reguas tbody+tbody .grupo{border-top:1px solid var(--fio)}
+.reguas tbody:not(.fechado)+tbody .grupo{margin-top:14px}
+.reguas tbody.fechado tr:not(.grupo){display:none}
+.reguas .grupo button{display:flex;justify-content:space-between;align-items:center;gap:20px;width:100%;min-height:46px;text-decoration:none;font-weight:700}
+.reguas .grupo th:has(button){padding:0}
+.reguas .grupo button span:last-child{font-weight:400;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+.reguas .grupo button:hover span:last-child{text-decoration-thickness:2px}
+.reguas .grupo i{font-style:normal;font-weight:900}
+.outro{margin-top:18px}
+.outro a,.fim a{padding:11px 0}
+
+/* ---- a prova, presa ao fundo da janela ---- */
+#prova{position:fixed;left:0;right:0;bottom:0;z-index:3;background:var(--papel);border-top:1px solid var(--tinta);padding:9px var(--margem) max(4px,env(safe-area-inset-bottom));font:400 14px/1.4 var(--titulo)}
+#prova.fora{visibility:hidden}
+#prova .de{font-stretch:96%;font-variant-numeric:tabular-nums}
+#prova .de span{color:var(--cinza);margin-left:.6em;white-space:nowrap}
+#prova b{font-weight:700}
+#prova .trecho{font:400 19px/1.32 var(--corpo);margin-top:3px;min-height:3.96em;overflow-wrap:anywhere}
+#prova .trecho span{color:var(--cinza)}      /* fora das três vizinhas de cada lado: é página, não é o trecho */
+#prova .trecho b,.excertos b{font-weight:600;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.14em;text-decoration-color:var(--tinta);text-decoration-skip-ink:none}
+#prova .trecho b.n,.excertos b.n{color:inherit;text-decoration-color:var(--ciano)}
+#prova .vai{display:flex;justify-content:space-between;gap:0 14px;font-stretch:92%;white-space:nowrap}
+#prova .vai>*{min-height:44px;display:inline-flex;align-items:center}
+
+/* ---- o seu jornal ---- */
+.nomes{font:500 23px/1.15 var(--titulo);font-stretch:82%;margin-top:14px}
+.nomes a{display:inline-block;min-height:44px;padding:9px 0 0;margin-right:.75em;text-decoration:none;white-space:nowrap}
+.nomes a::before{content:attr(data-t);display:block;height:0;overflow:hidden;visibility:hidden;font-weight:800}
+.nomes a:hover,.nomes a[aria-current]{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:.2em}
+.nomes a[aria-current]{font-weight:800}
+.dele{margin-top:34px;min-height:100svh}
+.dele h3{font-size:44px;font-weight:800;line-height:1;scroll-margin-top:16px}
+
+/* ---- as suas palavras: outra medida, só em contorno ---- */
+.exemplo{display:grid;gap:12px;margin:14px 0 0;max-width:40em}
+.exemplo li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:16px;align-items:start;font-size:17px;line-height:1.36}
+.exemplo canvas{width:112px;height:32px}
+#suas form{margin-top:26px}
+#suas input{display:block;width:100%;height:1.4em;font:900 clamp(52px,15vw,150px)/1.4 Campo,var(--titulo);font-stretch:70%;letter-spacing:.01em;text-transform:uppercase;color:var(--papel);-webkit-text-fill-color:var(--papel);-webkit-text-stroke:3px var(--tinta);paint-order:stroke fill;caret-color:var(--tinta);border-bottom:1px solid var(--tinta);outline-offset:0}
+#suas input.n{-webkit-text-stroke-color:var(--ciano)}
+#suas input::placeholder{color:var(--papel);-webkit-text-fill-color:var(--papel);-webkit-text-stroke:2px var(--fio);opacity:1}
+.pede{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:14px;font:500 19px/1.2 var(--titulo);font-stretch:92%}
+.pede>*{min-height:44px;display:inline-flex;align-items:center;gap:.4em}
+.pede select{appearance:none;-webkit-appearance:none;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23000' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 2px center;font-weight:700;text-decoration:underline;border-bottom:1px solid;padding:3px 24px 3px 0;max-width:100%}
+.pede button,.outros>button{font-weight:800;text-decoration-thickness:3px}
+.sugere{font:400 16px/1.3 var(--titulo);margin-top:8px}
+.sugere button{padding:11px 0;margin-right:1em}
+.sugere i,.aviso i,#suas .lido i{font-style:normal;font-weight:650}
+.aviso{font-size:21px;line-height:1.35;max-width:34em;margin-top:18px}
+.aviso:empty{display:none}
+.aviso button{min-height:44px;font:800 19px/1.2 var(--titulo);font-stretch:92%;text-decoration-thickness:3px}
+.aviso:focus{outline:0}
+.resposta .lido{margin-top:14px;white-space:normal;min-height:40px}
+.anos-suas{height:min(78svh,720px);margin-top:4px}
+.excertos{display:grid;gap:26px;margin-top:26px}
+.excertos li{padding:9px 0 0;border-top:1px solid var(--fio);margin-top:9px}
+.excertos li a{display:inline-block;font:400 14px/1.3 var(--titulo);padding:9px 0 12px}
+.excertos h3,.metodo h3{font-weight:700}
+.outros{margin-top:30px}
+.outros>button{min-height:44px;font:800 19px/1.2 var(--titulo);font-stretch:92%}
+.quadro-outros{margin-top:12px}
+.quadro-outros canvas{cursor:pointer}
+@media (max-width:379px){.reguas tbody td:last-child{font-size:13.5px;font-stretch:74%}}
+
+/* ---- como se mediu ---- */
+.metodo{margin-top:18px}
+.metodo h3{border-top:1px solid var(--tinta);padding-top:9px;margin:22px 0 6px;font-size:23px}
+.metodo p,.fim{max-width:36em}
+.metodo p+p{margin-top:.4em}
+.metodo i,.fim i{font-style:italic}
+.fim{margin-top:26px}
+.fim+.fim{margin-top:0}
+
+/* ---- todos os números ---- */
+.so-tabelas section{margin-top:64px;border-top:1px solid var(--tinta);padding-top:10px}
+.so-tabelas #pares{margin-top:16px}
+.so-tabelas .par{overflow-x:auto}
+.so-tabelas td:last-child:not(:nth-child(n+5)):not(:nth-child(-n+3)){text-align:right}
+
+@media (min-width:760px){
+  .mesma{font-size:clamp(30px,3vw,44px)}
+  #reguas,#jornal,#suas,#medida{margin-top:132px;padding-top:14px}
+  .resumo{margin-top:12px}
+  #prova .trecho{font-size:21px;min-height:0}
+  .dele h3{font-size:clamp(56px,6vw,92px)}
+  .nomes{font-size:25px}
+  .excertos{grid-template-columns:1fr 1fr;gap:40px}
+  .so-tabelas .par{display:grid;grid-template-columns:auto auto;gap:0 64px;align-items:start;justify-content:start}
+  .metodo h3{font-size:26px}
+}
+@media (min-width:1000px){
+  .reguas .grupo button{width:auto;gap:18px}
+  .exemplo li{grid-template-columns:170px minmax(0,1fr);gap:24px;font-size:19px}
+  .exemplo canvas{width:170px;height:44px}
+  .reguas tr{grid-template-columns:168px minmax(0,1fr) 318px;gap:0 22px;align-items:center}
+  #jornal .reguas tr{grid-template-columns:326px minmax(0,1fr) 318px}
+  .reguas thead tr{align-items:end}
+  .reguas thead th:not(.anos){position:static;width:auto;height:auto;clip-path:none;font-size:13px;line-height:16px;color:var(--cinza)}
+  .reguas thead tr .anos{grid-column:2}
+  .reguas tbody tr{padding:4px 0}
+  .reguas tbody td:nth-child(2),#jornal .reguas tbody td:nth-child(2){grid-area:1/2}
+  .reguas tbody td:last-child,#jornal .reguas tbody td:last-child{grid-area:1/3;text-align:left;font-size:15px}
+  .reguas tbody tr[data-n]:hover th{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+  #jornal .reguas tbody tr:hover th{text-decoration:none}
+  .fita{height:26px;margin:0}
+  #prova{display:grid;grid-template-columns:270px minmax(0,1fr) auto;gap:0 28px;align-items:baseline;padding-top:4px;padding-bottom:4px;min-height:56px}
+  #prova .trecho{margin:0}
+  #prova .vai{gap:0 22px}
+  .metodo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:0 40px}
+  .metodo .conta{display:contents}
+  .metodo h3,.metodo h3+div{border-top:1px solid var(--tinta);padding:10px 0 26px;margin:0}
+}

@@ -1,0 +1,325 @@
+{
+ "consulta": "2026-12-23",
+ "casos": [
+  {
+   "site": "www.dn.pt",
+   "ano": 2012,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 24844,
+   "resultados_nova": 24844
+  },
+  {
+   "site": "www.publico.pt",
+   "ano": 2012,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 25165,
+   "resultados_nova": 25165
+  },
+  {
+   "site": "www.jn.pt",
+   "ano": 2012,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 168455,
+   "resultados_nova": 168455
+  },
+  {
+   "site": "expresso.sapo.pt",
+   "ano": 2012,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 4339,
+   "resultados_nova": 4339
+  },
+  {
+   "site": "www.dn.pt",
+   "ano": 2012,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 27240,
+   "resultados_nova": 27240
+  },
+  {
+   "site": "www.publico.pt",
+   "ano": 2012,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 209685,
+   "resultados_nova": 209685
+  },
+  {
+   "site": "www.jn.pt",
+   "ano": 2012,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 25860,
+   "resultados_nova": 25860
+  },
+  {
+   "site": "expresso.sapo.pt",
+   "ano": 2012,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 4122,
+   "resultados_nova": 4122
+  },
+  {
+   "site": "www.dn.pt",
+   "ano": 2009,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 5,
+   "resultados_nova": 5
+  },
+  {
+   "site": "www.publico.pt",
+   "ano": 2009,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 206,
+   "resultados_nova": 206
+  },
+  {
+   "site": "www.jn.pt",
+   "ano": 2009,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 1,
+   "resultados_nova": 1
+  },
+  {
+   "site": "www.dn.pt",
+   "ano": 2009,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 3,
+   "resultados_nova": 3
+  },
+  {
+   "site": "www.publico.pt",
+   "ano": 2009,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 370,
+   "resultados_nova": 370
+  },
+  {
+   "site": "www.jn.pt",
+   "ano": 2009,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 3,
+   "resultados_nova": 3
+  },
+  {
+   "site": "expresso.sapo.pt",
+   "ano": 2009,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 1,
+   "resultados_nova": 1
+  },
+  {
+   "site": "www.dn.pt",
+   "ano": 2011,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 84864,
+   "resultados_nova": 84864
+  },
+  {
+   "site": "www.publico.pt",
+   "ano": 2011,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 53802,
+   "resultados_nova": 53802
+  },
+  {
+   "site": "www.jn.pt",
+   "ano": 2011,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 387040,
+   "resultados_nova": 387040
+  },
+  {
+   "site": "expresso.sapo.pt",
+   "ano": 2011,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 45,
+   "resultados_nova": 45
+  },
+  {
+   "site": "www.dn.pt",
+   "ano": 2011,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 58010,
+   "resultados_nova": 58010
+  },
+  {
+   "site": "expresso.sapo.pt",
+   "ano": 2011,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 36,
+   "resultados_nova": 36
+  },
+  {
+   "site": "www.dn.pt",
+   "ano": 2014,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 44206,
+   "resultados_nova": 44206
+  },
+  {
+   "site": "www.publico.pt",
+   "ano": 2014,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 78206,
+   "resultados_nova": 78206
+  },
+  {
+   "site": "www.jn.pt",
+   "ano": 2014,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 105300,
+   "resultados_nova": 105300
+  },
+  {
+   "site": "expresso.sapo.pt",
+   "ano": 2014,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 17718,
+   "resultados_nova": 17718
+  },
+  {
+   "site": "www.dn.pt",
+   "ano": 2014,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 25783,
+   "resultados_nova": 25783
+  },
+  {
+   "site": "www.publico.pt",
+   "ano": 2014,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 100534,
+   "resultados_nova": 100534
+  },
+  {
+   "site": "www.jn.pt",
+   "ano": 2014,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 21769,
+   "resultados_nova": 21769
+  },
+  {
+   "site": "expresso.sapo.pt",
+   "ano": 2014,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 27488,
+   "resultados_nova": 27488
+  },
+  {
+   "site": "www.dn.pt",
+   "ano": 2016,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 70939,
+   "resultados_nova": 70939
+  },
+  {
+   "site": "www.publico.pt",
+   "ano": 2016,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 150534,
+   "resultados_nova": 150534
+  },
+  {
+   "site": "www.jn.pt",
+   "ano": 2016,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 20221,
+   "resultados_nova": 20221
+  },
+  {
+   "site": "expresso.sapo.pt",
+   "ano": 2016,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 241735,
+   "resultados_nova": 241735
+  },
+  {
+   "site": "www.dn.pt",
+   "ano": 2016,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 70706,
+   "resultados_nova": 70706
+  },
+  {
+   "site": "www.publico.pt",
+   "ano": 2016,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 221322,
+   "resultados_nova": 221322
+  },
+  {
+   "site": "www.jn.pt",
+   "ano": 2016,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 24402,
+   "resultados_nova": 24402
+  },
+  {
+   "site": "expresso.sapo.pt",
+   "ano": 2016,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 19408,
+   "resultados_nova": 19408
+  },
+  {
+   "site": "expresso.sapo.pt",
+   "ano": 2009,
+   "anterior": "director",
+   "nova": "diretor",
+   "resultados_anterior": 1,
+   "resultados_nova": 1
+  },
+  {
+   "site": "www.publico.pt",
+   "ano": 2011,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 503233,
+   "resultados_nova": 503233
+  },
+  {
+   "site": "www.jn.pt",
+   "ano": 2011,
+   "anterior": "projecto",
+   "nova": "projeto",
+   "resultados_anterior": 56249,
+   "resultados_nova": 56249
+  }
+ ]
+}

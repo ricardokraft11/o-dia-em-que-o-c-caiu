@@ -1,0 +1,40 @@
+B041	OPI	2	
+B042	AGE	2	
+B043	LEI	3	
+B044	OPI	3	
+B045	OPI	3	
+B046	RED	3	
+B047	LEI	3	
+B048	AO	3	
+B049	CON	3	
+B050	CIT	1	citação literal de artigo brasileiro em notícia do Público (fronteira CIT/BRA)
+B051	OPI	3	
+B052	RED	1	título nas Últimas com expressão entre aspas; pode ser lapso de redação, Lusa ou citação
+B053	LEI	3	
+B054	RED	2	
+B055	OPI	3	
+B056	CON	2	
+B057	AGN	3	
+B058	OPI	3	
+B059	OPI	3	
+B060	OPI	3	
+B061	OPI	3	
+B062	LEI	3	
+B063	OPI	3	
+B064	RED	1	título de notícia de última hora na capa; pode ser lapso de redação ou despacho da Lusa
+B065	VID	3	
+B066	OPI	3	
+B067	OPI	3	
+B068	OPI	3	
+B069	CIT	3	
+B070	BRA	1	etiqueta de profissão de colunista brasileiro (Antônio Grassi) no índice de Opinião; fronteira BRA/OPI/SER
+B071	VID	3	
+B072	OPI	3	
+B073	OPI	3	
+B074	AGE	1	notícia cultural em 2013 com estilo de despacho da Lusa; sem assinatura pode ser RED ou BRA
+B075	ESC	3	
+B076	OPI	3	
+B077	OPI	3	
+B078	OPI	3	
+B079	SER	3	
+B080	RED	3	

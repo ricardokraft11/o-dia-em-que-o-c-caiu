@@ -1,0 +1,329 @@
+par,casa,jornal,desde,A,B,parte_B,leitura
+deficientes,cm,Correio da Manhã,2019,5,11,0.688,usa as duas
+deficientes,dn,Diário de Notícias,2019,7,19,0.731,usa as duas
+deficientes,jeconomico,Jornal Económico,2019,1,15,0.938,usa a nova
+deficientes,jn,Jornal de Notícias,2019,8,13,0.619,usa as duas
+deficientes,lusa,Lusa,2019,11,15,0.577,usa as duas
+deficientes,nm,Notícias ao Minuto,2019,1,18,0.947,usa a nova
+deficientes,observador,Observador,2019,3,7,0.700,usa as duas
+deficientes,rr,Renascença,2019,7,16,0.696,usa as duas
+deficientes,tsf,TSF,2019,3,8,0.727,usa as duas
+deficientes,visao,Visão,2019,3,5,0.625,usa as duas
+orgulhogay,dn,Diário de Notícias,2020,3,10,0.769,usa a nova
+orgulhogay,lusa,Lusa,2020,7,33,0.825,usa a nova
+transexual,cm,Correio da Manhã,2020,3,9,0.750,usa a nova
+transexual,dn,Diário de Notícias,2020,12,19,0.613,usa as duas
+transexual,i,i,2020,3,5,0.625,usa as duas
+transexual,jn,Jornal de Notícias,2020,6,7,0.538,usa as duas
+transexual,lusa,Lusa,2020,4,8,0.667,usa as duas
+transexual,observador,Observador,2020,5,19,0.792,usa a nova
+ilegais,lusa,Lusa,2020,6,2,0.250,quase sempre a antiga
+semabrigo,cm,Correio da Manhã,2021,10,1,0.091,fica com a antiga
+semabrigo,dn,Diário de Notícias,2021,44,4,0.083,fica com a antiga
+semabrigo,i,i,2021,33,2,0.057,fica com a antiga
+semabrigo,jn,Jornal de Notícias,2021,35,1,0.028,fica com a antiga
+semabrigo,lusa,Lusa,2021,31,0,0.000,fica com a antiga
+semabrigo,nm,Notícias ao Minuto,2021,8,0,0.000,fica com a antiga
+semabrigo,observador,Observador,2021,13,1,0.071,fica com a antiga
+semabrigo,rr,Renascença,2021,40,6,0.130,quase sempre a antiga
+semabrigo,rtp,RTP,2021,17,3,0.150,quase sempre a antiga
+semabrigo,sapo,SAPO Notícias,2021,21,5,0.192,quase sempre a antiga
+semabrigo,sol,Sol,2021,13,0,0.000,fica com a antiga
+semabrigo,tsf,TSF,2021,6,3,0.333,usa as duas
+semabrigo,tvi,TVI24 / TVI,2021,10,1,0.091,fica com a antiga
+semabrigo,visao,Visão,2021,11,2,0.154,quase sempre a antiga
+funcpublicos,dinheirovivo,Dinheiro Vivo,2020,9,2,0.182,quase sempre a antiga
+funcpublicos,dn,Diário de Notícias,2020,31,8,0.205,quase sempre a antiga
+funcpublicos,expresso,Expresso,2020,11,2,0.154,quase sempre a antiga
+funcpublicos,jeconomico,Jornal Económico,2020,7,3,0.300,usa as duas
+funcpublicos,jn,Jornal de Notícias,2020,20,9,0.310,usa as duas
+funcpublicos,lusa,Lusa,2020,15,10,0.400,usa as duas
+funcpublicos,observador,Observador,2020,16,4,0.200,quase sempre a antiga
+funcpublicos,publico,Público,2020,7,2,0.222,quase sempre a antiga
+funcpublicos,rr,Renascença,2020,15,4,0.211,quase sempre a antiga
+funcpublicos,sapo,SAPO Notícias,2020,7,3,0.300,usa as duas
+funcpublicos,tsf,TSF,2020,4,6,0.600,usa as duas
+funcpublicos,visao,Visão,2020,7,6,0.462,usa as duas
+colaboradores,aeiou,IOL,2020,18,0,0.000,fica com a antiga
+colaboradores,cm,Correio da Manhã,2020,37,3,0.075,fica com a antiga
+colaboradores,dinheirovivo,Dinheiro Vivo,2020,36,11,0.234,quase sempre a antiga
+colaboradores,dn,Diário de Notícias,2020,79,3,0.037,fica com a antiga
+colaboradores,expresso,Expresso,2020,24,0,0.000,fica com a antiga
+colaboradores,i,i,2020,17,0,0.000,fica com a antiga
+colaboradores,jeconomico,Jornal Económico,2020,88,25,0.221,quase sempre a antiga
+colaboradores,jn,Jornal de Notícias,2020,120,6,0.048,fica com a antiga
+colaboradores,lusa,Lusa,2020,109,9,0.076,fica com a antiga
+colaboradores,negocios,Jornal de Negócios,2020,53,2,0.036,fica com a antiga
+colaboradores,nm,Notícias ao Minuto,2020,18,0,0.000,fica com a antiga
+colaboradores,observador,Observador,2020,16,1,0.059,fica com a antiga
+colaboradores,publico,Público,2020,15,0,0.000,fica com a antiga
+colaboradores,rr,Renascença,2020,39,2,0.049,fica com a antiga
+colaboradores,rtp,RTP,2020,13,0,0.000,fica com a antiga
+colaboradores,sabado,Sábado,2020,11,1,0.083,fica com a antiga
+colaboradores,sapo,SAPO Notícias,2020,34,2,0.056,fica com a antiga
+colaboradores,sicn,SIC Notícias,2020,10,1,0.091,fica com a antiga
+colaboradores,sol,Sol,2020,26,1,0.037,fica com a antiga
+colaboradores,tsf,TSF,2020,12,0,0.000,fica com a antiga
+colaboradores,tvi,TVI24 / TVI,2020,7,2,0.222,quase sempre a antiga
+colaboradores,visao,Visão,2020,37,0,0.000,fica com a antiga
+holanda,abola,A Bola,2021,0,16,1.000,usa a nova
+holanda,cm,Correio da Manhã,2021,1,10,0.909,usa a nova
+holanda,dn,Diário de Notícias,2021,8,58,0.879,usa a nova
+holanda,expresso,Expresso,2021,1,10,0.909,usa a nova
+holanda,i,i,2021,0,19,1.000,usa a nova
+holanda,jeconomico,Jornal Económico,2021,3,14,0.824,usa a nova
+holanda,jn,Jornal de Notícias,2021,1,32,0.970,usa a nova
+holanda,lusa,Lusa,2021,13,97,0.882,usa a nova
+holanda,nm,Notícias ao Minuto,2021,1,11,0.917,usa a nova
+holanda,observador,Observador,2021,3,37,0.925,usa a nova
+holanda,ojogo,O Jogo,2021,0,17,1.000,usa a nova
+holanda,publico,Público,2021,0,11,1.000,usa a nova
+holanda,record,Record,2021,14,0,0.000,fica com a antiga
+holanda,rr,Renascença,2021,3,29,0.906,usa a nova
+holanda,rtp,RTP,2021,1,9,0.900,usa a nova
+holanda,sapo,SAPO Notícias,2021,3,23,0.885,usa a nova
+holanda,sol,Sol,2021,0,21,1.000,usa a nova
+holanda,tsf,TSF,2021,0,19,1.000,usa a nova
+holanda,visao,Visão,2021,7,15,0.682,usa as duas
+neerlandes,dn,Diário de Notícias,2022,20,11,0.355,usa as duas
+neerlandes,jeconomico,Jornal Económico,2022,3,5,0.625,usa as duas
+neerlandes,lusa,Lusa,2022,6,17,0.739,usa as duas
+neerlandes,observador,Observador,2022,13,7,0.350,usa as duas
+neerlandes,record,Record,2022,34,0,0.000,fica com a antiga
+neerlandes,sapo,SAPO Notícias,2022,5,6,0.545,usa as duas
+kiev,abola,A Bola,2022,8,0,0.000,fica com a antiga
+kiev,cm,Correio da Manhã,2022,60,0,0.000,fica com a antiga
+kiev,dinheirovivo,Dinheiro Vivo,2022,11,0,0.000,fica com a antiga
+kiev,dn,Diário de Notícias,2022,368,2,0.005,fica com a antiga
+kiev,expresso,Expresso,2022,17,1,0.056,fica com a antiga
+kiev,i,i,2022,33,2,0.057,fica com a antiga
+kiev,jeconomico,Jornal Económico,2022,22,3,0.120,quase sempre a antiga
+kiev,jn,Jornal de Notícias,2022,84,0,0.000,fica com a antiga
+kiev,lusa,Lusa,2022,344,3,0.009,fica com a antiga
+kiev,negocios,Jornal de Negócios,2022,14,0,0.000,fica com a antiga
+kiev,nm,Notícias ao Minuto,2022,2,66,0.971,usa a nova
+kiev,observador,Observador,2022,213,0,0.000,fica com a antiga
+kiev,ojogo,O Jogo,2022,8,0,0.000,fica com a antiga
+kiev,record,Record,2022,9,0,0.000,fica com a antiga
+kiev,rr,Renascença,2022,155,1,0.006,fica com a antiga
+kiev,rtp,RTP,2022,47,0,0.000,fica com a antiga
+kiev,sabado,Sábado,2022,11,0,0.000,fica com a antiga
+kiev,sapo,SAPO Notícias,2022,72,0,0.000,fica com a antiga
+kiev,sicn,SIC Notícias,2022,40,0,0.000,fica com a antiga
+kiev,sol,Sol,2022,38,1,0.026,fica com a antiga
+kiev,tsf,TSF,2022,80,0,0.000,fica com a antiga
+kiev,tvi,TVI24 / TVI,2022,32,0,0.000,fica com a antiga
+kiev,visao,Visão,2022,43,0,0.000,fica com a antiga
+birmania,cm,Correio da Manhã,2018,1,10,0.909,usa a nova
+birmania,dn,Diário de Notícias,2018,8,21,0.724,usa as duas
+birmania,expresso,Expresso,2018,1,7,0.875,usa a nova
+birmania,jn,Jornal de Notícias,2018,0,16,1.000,usa a nova
+birmania,lusa,Lusa,2018,6,48,0.889,usa a nova
+birmania,observador,Observador,2018,0,12,1.000,usa a nova
+birmania,rr,Renascença,2018,1,41,0.976,usa a nova
+birmania,tsf,TSF,2018,0,9,1.000,usa a nova
+pedofilia,cm,Correio da Manhã,2020,5,7,0.583,usa as duas
+pedofilia,dn,Diário de Notícias,2020,16,72,0.818,usa a nova
+pedofilia,expresso,Expresso,2020,4,17,0.810,usa a nova
+pedofilia,i,i,2020,2,19,0.905,usa a nova
+pedofilia,jn,Jornal de Notícias,2020,10,29,0.744,usa as duas
+pedofilia,lusa,Lusa,2020,6,17,0.739,usa as duas
+pedofilia,observador,Observador,2020,12,11,0.478,usa as duas
+pedofilia,rr,Renascença,2020,6,34,0.850,usa a nova
+pedofilia,rtp,RTP,2020,3,5,0.625,usa as duas
+pedofilia,sapo,SAPO Notícias,2020,2,11,0.846,usa a nova
+pedofilia,sol,Sol,2020,6,14,0.700,usa as duas
+pedofilia,tsf,TSF,2020,0,10,1.000,usa a nova
+pedofilia,tvi,TVI24 / TVI,2020,1,8,0.889,usa a nova
+daesh,abola,A Bola,2016,31,10,0.244,quase sempre a antiga
+daesh,aeiou,IOL,2016,43,0,0.000,fica com a antiga
+daesh,cm,Correio da Manhã,2016,18,262,0.936,usa a nova
+daesh,dn,Diário de Notícias,2016,348,45,0.115,quase sempre a antiga
+daesh,economico,Diário Económico,2016,93,132,0.587,usa as duas
+daesh,expresso,Expresso,2016,68,168,0.712,usa as duas
+daesh,i,i,2016,30,11,0.268,usa as duas
+daesh,jeconomico,Jornal Económico,2016,14,7,0.333,usa as duas
+daesh,jn,Jornal de Notícias,2016,269,18,0.063,fica com a antiga
+daesh,lusa,Lusa,2016,81,2,0.024,fica com a antiga
+daesh,negocios,Jornal de Negócios,2016,8,20,0.714,usa as duas
+daesh,nm,Notícias ao Minuto,2016,54,20,0.270,usa as duas
+daesh,observador,Observador,2016,115,23,0.167,quase sempre a antiga
+daesh,ojogo,O Jogo,2016,26,8,0.235,quase sempre a antiga
+daesh,publico,Público,2016,59,37,0.385,usa as duas
+daesh,rr,Renascença,2016,146,3,0.020,fica com a antiga
+daesh,rtp,RTP,2016,63,2,0.031,fica com a antiga
+daesh,sabado,Sábado,2016,105,17,0.139,quase sempre a antiga
+daesh,sapo,SAPO Notícias,2016,14,2,0.125,quase sempre a antiga
+daesh,sicn,SIC Notícias,2016,9,320,0.973,usa a nova
+daesh,sol,Sol,2016,21,12,0.364,usa as duas
+daesh,tsf,TSF,2016,28,63,0.692,usa as duas
+daesh,tvi,TVI24 / TVI,2016,53,0,0.000,fica com a antiga
+daesh,visao,Visão,2016,49,24,0.329,usa as duas
+crise_clima,aeiou,IOL,2019,16,3,0.158,quase sempre a antiga
+crise_clima,cm,Correio da Manhã,2019,20,2,0.091,fica com a antiga
+crise_clima,dinheirovivo,Dinheiro Vivo,2019,10,1,0.091,fica com a antiga
+crise_clima,dn,Diário de Notícias,2019,207,23,0.100,fica com a antiga
+crise_clima,expresso,Expresso,2019,28,4,0.125,quase sempre a antiga
+crise_clima,i,i,2019,14,5,0.263,usa as duas
+crise_clima,jeconomico,Jornal Económico,2019,76,1,0.013,fica com a antiga
+crise_clima,jn,Jornal de Notícias,2019,77,14,0.154,quase sempre a antiga
+crise_clima,lusa,Lusa,2019,86,16,0.157,quase sempre a antiga
+crise_clima,negocios,Jornal de Negócios,2019,38,0,0.000,fica com a antiga
+crise_clima,nm,Notícias ao Minuto,2019,11,0,0.000,fica com a antiga
+crise_clima,observador,Observador,2019,79,3,0.037,fica com a antiga
+crise_clima,publico,Público,2019,30,15,0.333,usa as duas
+crise_clima,rr,Renascença,2019,73,14,0.161,quase sempre a antiga
+crise_clima,rtp,RTP,2019,14,7,0.333,usa as duas
+crise_clima,sabado,Sábado,2019,24,1,0.040,fica com a antiga
+crise_clima,sapo,SAPO Notícias,2019,42,9,0.176,quase sempre a antiga
+crise_clima,sicn,SIC Notícias,2019,11,0,0.000,fica com a antiga
+crise_clima,sol,Sol,2019,11,5,0.312,usa as duas
+crise_clima,tsf,TSF,2019,25,1,0.038,fica com a antiga
+crise_clima,tvi,TVI24 / TVI,2019,7,1,0.125,quase sempre a antiga
+crise_clima,visao,Visão,2019,91,7,0.071,fica com a antiga
+incendios,aeiou,IOL,2018,5,3,0.375,usa as duas
+incendios,cm,Correio da Manhã,2018,12,5,0.294,usa as duas
+incendios,dn,Diário de Notícias,2018,31,12,0.279,usa as duas
+incendios,i,i,2018,22,1,0.043,fica com a antiga
+incendios,jeconomico,Jornal Económico,2018,22,6,0.214,quase sempre a antiga
+incendios,jn,Jornal de Notícias,2018,27,8,0.229,quase sempre a antiga
+incendios,lusa,Lusa,2018,95,14,0.128,quase sempre a antiga
+incendios,negocios,Jornal de Negócios,2018,8,2,0.200,quase sempre a antiga
+incendios,nm,Notícias ao Minuto,2018,12,1,0.077,fica com a antiga
+incendios,observador,Observador,2018,17,5,0.227,quase sempre a antiga
+incendios,publico,Público,2018,17,8,0.320,usa as duas
+incendios,rr,Renascença,2018,32,17,0.347,usa as duas
+incendios,rtp,RTP,2018,7,4,0.364,usa as duas
+incendios,sabado,Sábado,2018,11,0,0.000,fica com a antiga
+incendios,sapo,SAPO Notícias,2018,37,13,0.260,usa as duas
+incendios,sol,Sol,2018,19,0,0.000,fica com a antiga
+incendios,tsf,TSF,2018,23,6,0.207,quase sempre a antiga
+incendios,visao,Visão,2018,7,1,0.125,quase sempre a antiga
+mpox,lusa,Lusa,2023,0,11,1.000,usa a nova
+mpox,rr,Renascença,2023,3,13,0.812,usa a nova
+mpox,sapo,SAPO Notícias,2023,1,7,0.875,usa a nova
+mpox,sol,Sol,2023,0,17,1.000,usa a nova
+eutanasia,aeiou,IOL,2018,10,0,0.000,fica com a antiga
+eutanasia,cm,Correio da Manhã,2018,8,0,0.000,fica com a antiga
+eutanasia,dn,Diário de Notícias,2018,192,10,0.050,fica com a antiga
+eutanasia,expresso,Expresso,2018,25,1,0.038,fica com a antiga
+eutanasia,i,i,2018,15,1,0.062,fica com a antiga
+eutanasia,jeconomico,Jornal Económico,2018,84,2,0.023,fica com a antiga
+eutanasia,jn,Jornal de Notícias,2018,90,12,0.118,quase sempre a antiga
+eutanasia,lusa,Lusa,2018,47,9,0.161,quase sempre a antiga
+eutanasia,negocios,Jornal de Negócios,2018,29,0,0.000,fica com a antiga
+eutanasia,nm,Notícias ao Minuto,2018,31,0,0.000,fica com a antiga
+eutanasia,observador,Observador,2018,30,0,0.000,fica com a antiga
+eutanasia,publico,Público,2018,9,0,0.000,fica com a antiga
+eutanasia,rr,Renascença,2018,587,15,0.025,fica com a antiga
+eutanasia,rtp,RTP,2018,14,2,0.125,quase sempre a antiga
+eutanasia,sabado,Sábado,2018,26,3,0.103,quase sempre a antiga
+eutanasia,sapo,SAPO Notícias,2018,9,1,0.100,fica com a antiga
+eutanasia,sol,Sol,2018,33,0,0.000,fica com a antiga
+eutanasia,tsf,TSF,2018,33,1,0.029,fica com a antiga
+eutanasia,tvi,TVI24 / TVI,2018,19,0,0.000,fica com a antiga
+eutanasia,visao,Visão,2018,67,15,0.183,quase sempre a antiga
+animais,aeiou,IOL,2018,11,1,0.083,fica com a antiga
+animais,cm,Correio da Manhã,2018,15,8,0.348,usa as duas
+animais,dn,Diário de Notícias,2018,20,10,0.333,usa as duas
+animais,i,i,2018,5,4,0.444,usa as duas
+animais,jeconomico,Jornal Económico,2018,12,6,0.333,usa as duas
+animais,jn,Jornal de Notícias,2018,19,26,0.578,usa as duas
+animais,lusa,Lusa,2018,3,8,0.727,usa as duas
+animais,nm,Notícias ao Minuto,2018,9,1,0.100,fica com a antiga
+animais,observador,Observador,2018,6,7,0.538,usa as duas
+animais,rr,Renascença,2018,9,4,0.308,usa as duas
+animais,rtp,RTP,2018,0,10,1.000,usa a nova
+animais,sabado,Sábado,2018,6,11,0.647,usa as duas
+animais,sicn,SIC Notícias,2018,4,4,0.500,usa as duas
+animais,tsf,TSF,2018,2,8,0.800,usa a nova
+animais,visao,Visão,2018,34,7,0.171,quase sempre a antiga
+penalty,abola,A Bola,2018,0,83,1.000,usa a nova
+penalty,aeiou,IOL,2018,0,28,1.000,usa a nova
+penalty,cm,Correio da Manhã,2018,0,24,1.000,usa a nova
+penalty,dn,Diário de Notícias,2018,1,61,0.984,usa a nova
+penalty,expresso,Expresso,2018,0,11,1.000,usa a nova
+penalty,jn,Jornal de Notícias,2018,3,42,0.933,usa a nova
+penalty,lusa,Lusa,2018,0,68,1.000,usa a nova
+penalty,negocios,Jornal de Negócios,2018,0,25,1.000,usa a nova
+penalty,nm,Notícias ao Minuto,2018,0,35,1.000,usa a nova
+penalty,observador,Observador,2018,4,63,0.940,usa a nova
+penalty,ojogo,O Jogo,2018,0,157,1.000,usa a nova
+penalty,publico,Público,2018,0,21,1.000,usa a nova
+penalty,record,Record,2018,0,316,1.000,usa a nova
+penalty,rr,Renascença,2018,2,76,0.974,usa a nova
+penalty,rtp,RTP,2018,0,14,1.000,usa a nova
+penalty,sabado,Sábado,2018,0,27,1.000,usa a nova
+penalty,sapo,SAPO Notícias,2018,0,16,1.000,usa a nova
+penalty,tsf,TSF,2018,0,44,1.000,usa a nova
+penalty,tvi,TVI24 / TVI,2018,0,14,1.000,usa a nova
+derbi,abola,A Bola,2019,0,32,1.000,usa a nova
+derbi,aeiou,IOL,2019,1,31,0.969,usa a nova
+derbi,cm,Correio da Manhã,2019,0,17,1.000,usa a nova
+derbi,dn,Diário de Notícias,2019,0,58,1.000,usa a nova
+derbi,jn,Jornal de Notícias,2019,0,38,1.000,usa a nova
+derbi,lusa,Lusa,2019,2,61,0.968,usa a nova
+derbi,negocios,Jornal de Negócios,2019,0,8,1.000,usa a nova
+derbi,nm,Notícias ao Minuto,2019,1,44,0.978,usa a nova
+derbi,observador,Observador,2019,2,17,0.895,usa a nova
+derbi,ojogo,O Jogo,2019,0,67,1.000,usa a nova
+derbi,publico,Público,2019,8,0,0.000,fica com a antiga
+derbi,record,Record,2019,0,309,1.000,usa a nova
+derbi,rr,Renascença,2019,0,41,1.000,usa a nova
+derbi,rtp,RTP,2019,0,10,1.000,usa a nova
+derbi,sabado,Sábado,2019,0,30,1.000,usa a nova
+derbi,sapo,SAPO Notícias,2019,2,9,0.818,usa a nova
+derbi,sol,Sol,2019,1,11,0.917,usa a nova
+derbi,tsf,TSF,2019,0,28,1.000,usa a nova
+videoarbitro,abola,A Bola,2019,0,39,1.000,usa a nova
+videoarbitro,aeiou,IOL,2019,0,9,1.000,usa a nova
+videoarbitro,cm,Correio da Manhã,2019,1,7,0.875,usa a nova
+videoarbitro,dn,Diário de Notícias,2019,2,26,0.929,usa a nova
+videoarbitro,jeconomico,Jornal Económico,2019,1,12,0.923,usa a nova
+videoarbitro,jn,Jornal de Notícias,2019,3,28,0.903,usa a nova
+videoarbitro,lusa,Lusa,2019,5,14,0.737,usa as duas
+videoarbitro,nm,Notícias ao Minuto,2019,0,16,1.000,usa a nova
+videoarbitro,observador,Observador,2019,0,33,1.000,usa a nova
+videoarbitro,ojogo,O Jogo,2019,9,55,0.859,usa a nova
+videoarbitro,record,Record,2019,6,158,0.963,usa a nova
+videoarbitro,rr,Renascença,2019,1,39,0.975,usa a nova
+videoarbitro,sabado,Sábado,2019,3,7,0.700,usa as duas
+videoarbitro,sapo,SAPO Notícias,2019,1,10,0.909,usa a nova
+videoarbitro,tsf,TSF,2019,4,7,0.636,usa as duas
+internet,aeiou,IOL,2018,21,10,0.323,usa as duas
+internet,cm,Correio da Manhã,2018,72,21,0.226,quase sempre a antiga
+internet,dinheirovivo,Dinheiro Vivo,2018,11,23,0.676,usa as duas
+internet,dn,Diário de Notícias,2018,101,164,0.619,usa as duas
+internet,expresso,Expresso,2018,17,30,0.638,usa as duas
+internet,i,i,2018,3,11,0.786,usa a nova
+internet,jeconomico,Jornal Económico,2018,52,77,0.597,usa as duas
+internet,jn,Jornal de Notícias,2018,134,41,0.234,quase sempre a antiga
+internet,lusa,Lusa,2018,28,28,0.500,usa as duas
+internet,negocios,Jornal de Negócios,2018,28,45,0.616,usa as duas
+internet,nm,Notícias ao Minuto,2018,31,24,0.436,usa as duas
+internet,observador,Observador,2018,10,32,0.762,usa a nova
+internet,publico,Público,2018,21,4,0.160,quase sempre a antiga
+internet,record,Record,2018,7,11,0.611,usa as duas
+internet,rr,Renascença,2018,24,94,0.797,usa a nova
+internet,rtp,RTP,2018,11,8,0.421,usa as duas
+internet,sabado,Sábado,2018,93,19,0.170,quase sempre a antiga
+internet,sapo,SAPO Notícias,2018,23,37,0.617,usa as duas
+internet,sicn,SIC Notícias,2018,13,20,0.606,usa as duas
+internet,sol,Sol,2018,6,12,0.667,usa as duas
+internet,tsf,TSF,2018,22,14,0.389,usa as duas
+internet,tvi,TVI24 / TVI,2018,18,26,0.591,usa as duas
+internet,visao,Visão,2018,50,71,0.587,usa as duas
+fakenews,dn,Diário de Notícias,2018,30,249,0.892,usa a nova
+fakenews,expresso,Expresso,2018,15,12,0.444,usa as duas
+fakenews,jeconomico,Jornal Económico,2018,18,23,0.561,usa as duas
+fakenews,jn,Jornal de Notícias,2018,11,25,0.694,usa as duas
+fakenews,lusa,Lusa,2018,9,8,0.471,usa as duas
+fakenews,negocios,Jornal de Negócios,2018,4,15,0.789,usa a nova
+fakenews,nm,Notícias ao Minuto,2018,7,5,0.417,usa as duas
+fakenews,observador,Observador,2018,21,33,0.611,usa as duas
+fakenews,rr,Renascença,2018,11,28,0.718,usa as duas
+fakenews,rtp,RTP,2018,2,10,0.833,usa a nova
+fakenews,sabado,Sábado,2018,5,28,0.848,usa a nova
+fakenews,sapo,SAPO Notícias,2018,4,8,0.667,usa as duas
+fakenews,tsf,TSF,2018,5,8,0.615,usa as duas
+fakenews,visao,Visão,2018,14,22,0.611,usa as duas

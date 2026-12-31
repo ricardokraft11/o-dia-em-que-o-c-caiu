@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITULO}}</title>
+<meta name="description" content="{{DESCRICAO}}">
+<meta name="theme-color" content="#fbfcfd">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-31">
+<meta property="og:title" content="{{TITULO}}">
+<meta property="og:description" content="{{DESCRICAO}}">
+<meta property="og:locale" content="pt_BR">
+{{PARTILHA}}
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="icon" href="icone-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="preload" href="fontes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<noscript><style>.mira{display:none}.leitor .convite.convite{display:none!important}.leitor:not(.aberto) .ficha.ficha{display:block}.leitor.leitor{position:static}</style></noscript>
+</head>
+<body>
+<main>
+<section id="abertura" style="{{ESTILO_ACCAO}}">
+<header class="caderno"><p><span class="ate">2008</span><span class="desde">hoje</span></p></header>
+<p class="accao"><span class="so">acção</span><span aria-hidden="true">a<b>c</b>ção</span></p>
+<div class="entrada">
+<div class="texto"><h1>{{TITULO}}</h1><p class="v">{{ABERTURA}}</p></div>
+<nav id="jornais" aria-label="Jornais"><p class="v">{{CONVITE}}</p><ul>{{LISTA}}</ul></nav>
+</div>
+</section>
+<section id="dia">{{DIA}}</section>
+<section id="escada">
+<div class="linha entrada-escada"><p class="noite">{{ESCADA_EPOCA}}</p></div>
+<div class="cabeca"><h2>{{ESCADA_TITULO}}</h2><p class="corpo">{{ESCADA_TEXTO}}</p><aside><p>{{REGRA}}</p></aside></div>
+<p class="chave">{{CHAVE_ESCADA}}</p>
+{{TABELA1}}
+<div id="outras-casas">{{TABELA2}}</div>
+<div class="mira" aria-live="polite"><p>{{ESCADA_LEIA}}</p></div>
+</section>
+{{FIM}}
+</main>
+<script>window.DADOS={{DADOS}}</script>
+<script src="pagina.js"></script>
+<script src="secoes.js"></script>
+</body>
+</html>

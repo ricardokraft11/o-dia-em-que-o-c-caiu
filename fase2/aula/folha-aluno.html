@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-PT"><head><meta charset="utf-8"><title>As duas vidas do c: folha do aluno</title>
+<link rel="stylesheet" href="folha.css">
+<style>
+@page{size:A4;margin:10mm 12mm 9mm}
+.pag{position:relative;height:277mm}
+.pag+.pag{break-before:page}
+/* abertura */
+.abre{position:relative;height:37.1mm}
+.abre>img{position:absolute;left:0;top:0;width:186mm}
+.abre>p{position:absolute;left:0;top:21mm;width:94mm;font-size:11pt;line-height:1.24}
+.quem{position:absolute;right:0;top:19.2mm;width:80mm;font:10pt/1 Nota}
+.quem div{height:7.9mm;border-bottom:.5pt solid #000;padding-top:3.9mm}
+.quem div+div{width:100%}
+.quem span{margin-left:34mm}
+/* 1 */
+.manchetes{margin:2.6mm 0 .4mm;table-layout:fixed}
+.manchetes td{width:50%;padding-right:5mm;vertical-align:top}
+.manchetes td+td{padding:0 0 0 5mm}
+.manchetes .j{font:15.5pt/1.12 Jornal}
+.manchetes .m{font:17pt/1.06 Manchete}
+.manchetes .g{font-size:18.6pt;line-height:1;white-space:nowrap}
+.manchetes small{display:block;font:10pt/1.2 Nota;margin:.9mm 0 3.7mm}
+/* 2 */
+.separa{table-layout:fixed;margin-top:3mm}
+.separa th{font:10pt/1 NotaForte;height:5mm}
+.separa td{height:8mm;vertical-align:bottom}
+.separa .l{width:54mm;border-bottom:.5pt solid #000}
+.separa .v{width:6mm}
+.separa .w{font:19pt/1 Manchete;padding-bottom:.6mm}
+.escreve{border-bottom:.5pt solid #000;height:8.4mm}
+.regra{display:block;margin-top:3.4mm}
+.voto{margin-top:3mm;table-layout:fixed}
+.voto td{vertical-align:bottom}
+.voto s{display:inline-block;text-decoration:none;width:13mm;border-bottom:.5pt solid #000;margin-left:2mm}
+.voto big{font:19pt/1 Manchete}
+u{text-decoration:underline;text-decoration-thickness:1.6pt;text-underline-offset:2.2pt;text-decoration-skip-ink:none}
+/* 3 */
+.latim{table-layout:fixed;margin:2mm 0 2.4mm}
+.latim td{vertical-align:top;width:30.5mm}
+.latim td:nth-child(3){width:28mm}
+.latim td:nth-child(5){width:37mm}
+.latim td:nth-child(6){width:auto}
+.latim i{font-size:12pt}
+.latim p{font:28pt/1.05 Cartaz;white-space:nowrap}
+.latim s{display:inline-block;text-decoration:none;width:5.8mm;height:7.4mm;border-bottom:1.5pt solid #000;margin:0 .5mm}
+.nomes{margin:1.2mm 0 2.6mm;font:13pt/1.3 Manchete}
+.nomes span{margin-right:13mm}
+.livro{margin-top:2.6mm}
+.livro td{vertical-align:top}
+.livro .g{width:85mm;padding-left:5mm}
+.livro img{width:80mm;display:block}
+.cred{font:7.6pt/1.2 Nota;margin-top:.3mm}
+.pares{margin-top:2mm}
+.pares td{vertical-align:top}
+.pares .e{padding-right:8mm}
+.pares .a,.pares .b,.pares .p{font:14pt/6.7mm Manchete;white-space:nowrap;width:1mm}
+.pares .p{padding-left:2mm}
+.pares .b{padding-left:2mm}
+.fala{margin-top:2mm}
+/* 4 */
+.det{table-layout:fixed;margin-top:1.6mm}
+.det th{font:13pt/1 Manchete;padding-bottom:1.3mm}
+.det td{vertical-align:top;padding-right:5mm;font-size:10.5pt;line-height:1.2}
+.det td p{margin-bottom:1.3mm}
+.det .res td{padding-top:4.4mm;font:10pt/1 Nota;white-space:nowrap}
+.det s{display:inline-block;text-decoration:none;width:20mm;border-bottom:.5pt solid #000;margin:0 .8mm}
+.pc{margin-top:2.4mm}
+.busca td{font:10pt/1 Nota;border-bottom:.5pt solid #000;height:7.6mm;vertical-align:bottom;padding-bottom:.7mm;width:56mm}
+.busca td+td{width:36mm}
+.busca td+td+td{width:auto}
+/* 5, 6 */
+.fim{margin-top:4mm;table-layout:fixed}
+.fim>tbody>tr>td,.fim>tr>td{vertical-align:top}
+.fim .v{width:7mm}
+.fim p{margin-top:1.4mm;font-size:10.5pt;line-height:1.24}
+.casa{margin-top:1mm;table-layout:fixed}
+.casa th{font:10pt/1.2 Nota;text-align:center}
+.casa td{border:.5pt solid #000;height:7.4mm}
+</style></head><body>
+
+<section class="pag">
+ <div class="abre"><img src="imagens/titulo.svg" alt="As duas vidas do c">
+  <p>Os jornais portugueses deixaram de escrever letras que ninguém dizia. Uma delas já tinha saído da fala há mais de mil anos.</p>
+  <div class="quem"><div>Nome</div><div>Turma<span>Data</span></div></div>
+ </div>
+
+ <div class="topo"><h2>1. Risca a letra</h2><span class="modo">individual, a lápis</span></div>
+ <p style="margin-top:1.6mm">Oito manchetes verdadeiras, na ortografia antiga, a de antes do Acordo de 1990. Risca as letras que hoje já não se escrevem. Atenção: numa delas não há nada para riscar.</p>
+ <table class="manchetes"><tr><td>
+  <p class="m g">Pavarotti em Abril actua no Atlântico</p><small>Jornal de Notícias, fevereiro de 2006</small>
+  <p class="j">Tintim. Um repórter detective quase de carne e osso</p><small>i, julho de 2011</small>
+  <p class="m">Fernando Mendes estreia espectáculo no Festival de Humor Solrir</p><small>Lusa, dezembro de 2009</small>
+  <p class="j">Não é um filme de ficção, é fungo que papa plástico no mar</p><small>Renascença, agosto de 2017</small>
+ </td><td>
+  <p class="j">Petição polémica quer Figo de volta à selecção</p><small>Diário de Notícias, outubro de 2007</small>
+  <p class="m">As crianças têm direito a pais afectivos e efectivos</p><small>i, agosto de 2010</small>
+  <p class="j">Os bonitos namoram sempre com bonitos? Há uma excepção</p><small>Sol, junho de 2015</small>
+  <p class="m">Concerto de Taylor Swift gerou actividade sísmica em quase toda a cidade de Lisboa</p><small>Público, maio de 2024</small>
+ </td></tr></table>
+
+ <div class="topo"><h2>2. A regra</h2><span class="modo">em voz alta, com a turma</span></div>
+ <p style="margin-top:1.6mm">Diz cada palavra em voz alta, sem exagerar. Ouve-se o <i>c</i>? Ouve-se o <i>p</i>? Escreve-a na coluna certa <b>como se escreve hoje</b>.</p>
+ <table class="separa">
+  <tr><th class="l" style="border:0">ouve-se</th><th class="v"></th><th colspan="2">na ortografia antiga</th><th class="v"></th><th class="l" style="border:0">não se ouve</th></tr>
+  <tr><td class="l"></td><td class="v"></td><td class="w">acto</td><td class="w">facto</td><td class="v"></td><td class="l"></td></tr>
+  <tr><td class="l"></td><td class="v"></td><td class="w">director</td><td class="w">pacto</td><td class="v"></td><td class="l"></td></tr>
+  <tr><td class="l"></td><td class="v"></td><td class="w">óptimo</td><td class="w">ficção</td><td class="v"></td><td class="l"></td></tr>
+  <tr><td class="l"></td><td class="v"></td><td class="w">selecção</td><td class="w">apto</td><td class="v"></td><td class="l"></td></tr>
+  <tr><td class="l"></td><td class="v"></td><td class="w">projecto</td><td class="w">adoptar</td><td class="v"></td><td class="l"></td></tr>
+  <tr><td class="l"></td><td class="v"></td><td class="w">optar</td><td class="w">exacto</td><td class="v"></td><td class="l"></td></tr>
+  <tr><td class="l"></td><td class="v"></td><td></td><td></td><td class="v"></td><td class="l"></td></tr>
+ </table>
+ <p class="regra">Escreve a regra numa frase:</p><div class="escreve" style="height:5.5mm"></div><div class="escreve"></div>
+ <p class="regra">E estas três? Nem toda a gente as diz da mesma maneira. Quantos na turma dizem o <i>c</i> sublinhado?</p>
+ <table class="voto"><tr><td><big>se<u>c</u>tor</big><s></s></td><td><big>espe<u>c</u>tador</big><s></s></td><td><big>cara<u>c</u>terística</big><s></s></td></tr></table>
+</section>
+<section class="pag">
+ <div class="topo"><h2>3. A primeira vida</h2><span class="modo">a pares</span></div>
+ <p style="margin-top:1.8mm"><b>a)</b> Do latim ao português. Completa as palavras. Falta sempre a mesma letra.</p>
+ <table class="latim"><tr><td><i>noctem</i><p>no<s></s>te</p></td><td><i>lactem</i><p>le<s></s>te</p></td><td><i>octo</i><p>o<s></s>to</p></td><td><i>pectus</i><p>pe<s></s>to</p></td><td><i>directum</i><p>dire<s></s>to</p></td><td><i>factum</i><p>fe<s></s>to</p></td></tr></table>
+ <p><b>b)</b> Que letra tinha o latim nesse lugar? ______ O que lhe aconteceu? Rodeia o nome do processo:</p>
+ <p class="nomes"><span>assimilação</span><span>síncope</span><span>metátese</span><span>vocalização</span></p>
+ <table class="livro"><tr><td><b>c)</b> Séculos depois, quem escrevia foi buscar palavras ao latim dos livros, e o <i>c</i> voltou com elas. Nestes versos d’<i>Os Lusíadas</i>, sublinha a palavra em que o <i>c</i> já é <i>i</i> (aqui escrito <i>y</i>) e rodeia aquela em que voltou.</td>
+  <td class="g"><img src="imagens/lusiadas-1572.png" alt="A fama das victorias que tiueram, Que eu canto o peyto illustre Lusitano"><p class="cred">Canto I, 3, na edição com a data de 1572. Courtesy of the John Carter Brown Library, CC BY 4.0. Recorte, a preto e branco.</p></td></tr></table>
+ <table class="pares"><tr><td class="e"><b>d)</b> Liga as palavras da mesma família. As da direita vieram dos livros e estão na ortografia antiga. Risca o <i>c</i> nas que hoje já não o têm.
+   <p class="fala"><b>e)</b> O <i>c</i> desapareceu duas vezes. Rodeia. Da primeira vez mudou a <b>fala</b> / a <b>escrita</b>. Da segunda vez mudou a <b>fala</b> / a <b>escrita</b>.</p></td>
+  <td class="a">noite<br>direito<br>leite<br>feito<br>oito</td><td class="p">•<br>•<br>•<br>•<br>•</td><td class="p" style="padding-left:24mm">•<br>•<br>•<br>•<br>•</td><td class="b">facto<br>octogenário<br>nocturno<br>lácteo<br>directo</td></tr></table>
+
+ <div class="topo" style="margin-top:3mm"><h2>4. Detetives do arquivo</h2><span class="modo">a pares</span></div>
+ <p style="margin-top:1.6mm">O Arquivo.pt guarda páginas de jornais tal como estavam em cada dia. Em cada recorte, sublinha a palavra que mostra a ortografia. Escreve entre que datas o jornal mudou. Se não mudou, faz um traço.</p>
+ <table class="det">
+  <tr><th>Diário de Notícias</th><th>Jornal de Notícias</th><th>Público</th></tr>
+  <tr><td><p><b>31/12/2011</b> rendas, restaurantes ou espectáculos, são alguns dos aumentos garantidos para 2012</p>
+   <p><b>1/1/2012</b> há promotoras que estão a reavaliar o mapa de espetáculos</p>
+   <p><b>4/1/2012</b> para a atriz Maria João Abreu são todos produtos de referência para Portugal</p></td>
+  <td><p><b>17/2/2012</b> Cadela bulldog adopta seis javalis bebés</p>
+   <p><b>18/2/2012</b> uma nova aplicação para iPad cujo objectivo é manter os gatos entretidos</p>
+   <p><b>21/2/2012</b> são exceção num dia em que muitas empresas dão feriado</p></td>
+  <td><p><b>11/6/2016</b> Actuais armadilhas para carnívoros colocam em risco o lince-ibérico</p>
+   <p><b>3/11/2018</b> Carros eléctricos já pagam carregamento rápido</p>
+   <p><b>22/6/2026</b> Adeptos da selecção portuguesa limpam estádio após jogo no Mundial?</p></td>
+  </tr>
+  <tr class="res"><td>entre<s></s>e<s></s></td><td>entre<s></s>e<s></s></td><td>entre<s></s>e<s></s></td></tr>
+ </table>
+ <p class="pc"><b>Com computador.</b> Em arquivo.pt pesquisa um destes endereços e compara dias do ano indicado: sicnoticias.sapo.pt (2012), ionline.pt (2015), rr.sapo.pt (2018).</p>
+ <table class="busca"><tr><td>Antes: palavra</td><td>dia</td><td>endereço</td></tr><tr><td>Depois: palavra</td><td>dia</td><td>endereço</td></tr></table>
+
+ <table class="fim"><tr><td>
+  <div class="topo"><h2>5. Para discutir</h2></div>
+  <p>Em 2024 o <i>Público</i> ainda escrevia <i>actividade</i> e a TSF já escrevia <i>atividade</i>. Há quem diga que o <i>c</i> de <i>director</i> avisava que o <i>e</i> é aberto. Há quem responda que <i>padeiro</i> também tem uma vogal aberta, sem letra a avisar. Se mandasses num jornal, mudavas?</p>
+  <div class="escreve"></div><div class="escreve"></div></td><td class="v"></td><td>
+  <div class="topo"><h2>6. Para casa</h2></div>
+  <p>Dita estas palavras a três pessoas de idades diferentes. Põe uma cruz onde houver <i>c</i> ou <i>p</i>.</p>
+  <table class="casa"><tr><th>idade</th><th>ação</th><th>diretor</th><th>ótimo</th><th>atual</th><th>facto</th></tr>
+   <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr></table></td></tr></table>
+</section>
+</body></html>

@@ -1,0 +1,542 @@
+{
+ "record": {
+  "nome": "Record",
+  "antes": {
+   "data": "20081031",
+   "hora": "0430",
+   "dia_da_semana": "sexta-feira",
+   "trecho": "O internacional búlgaro lesionou-se durante o recente compromisso da sua selecção",
+   "tipo": "artigo",
+   "url": "https://arquivo.pt/wayback/20081031043046/https://record.pt/noticia.asp?id=809206&idcanal=44",
+   "data_declarada": "20081022",
+   "palavra": "selecção",
+   "pos": 73,
+   "tam": 8
+  },
+  "depois": {
+   "data": "20090524",
+   "hora": "0707",
+   "dia_da_semana": "domingo",
+   "trecho": "Espero ir à seleção, fazer um bom trabalho e voltar para jogar a final da Libertadores",
+   "tipo": "artigo",
+   "url": "https://arquivo.pt/wayback/20090524070709/https://record.xl.pt/noticia.aspx?id=ad3961bd-6022-4a56-8331-e37222273419&idcanal=00000011-0000-0000-0000-000000000011",
+   "data_declarada": "20090523",
+   "palavra": "seleção",
+   "pos": 12,
+   "tam": 7
+  },
+  "noites": 205
+ },
+ "lusa": {
+  "nome": "Lusa",
+  "antes": {
+   "data": "20091218",
+   "hora": "1028",
+   "dia_da_semana": "sexta-feira",
+   "trecho": "Os líderes mundiais presentes na conferência sobre o clima retomaram os trabalhos, em Copenhaga, para um projecto de tratado, no último dia do encontro da ONU.",
+   "tipo": "secao",
+   "url": "https://arquivo.pt/wayback/20091218102847/https://lusa.pt/lusaweb",
+   "palavra": "projecto",
+   "pos": 105,
+   "tam": 8
+  },
+  "depois": {
+   "data": "20100408",
+   "hora": "1804",
+   "dia_da_semana": "quinta-feira",
+   "trecho": "O PS entregou no Parlamento um projeto de resolução que recomenda ao Governo a abertura de um concurso extraordinário dirigido aos professores contratados.",
+   "tipo": "secao",
+   "url": "https://arquivo.pt/wayback/20100408180401/https://lusa.pt/lusaweb",
+   "palavra": "projeto",
+   "pos": 31,
+   "tam": 7
+  },
+  "noites": 111
+ },
+ "visao": {
+  "nome": "Visão",
+  "antes": {
+   "data": "20100611",
+   "hora": "1401",
+   "dia_da_semana": "sexta-feira",
+   "trecho": "Mas os pontos fracos estão à vista. Saiba tudo sobre a selecção portuguesa de futebol",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20100611140116/https://aeiou.visao.pt/",
+   "palavra": "selecção",
+   "pos": 55,
+   "tam": 8
+  },
+  "depois": {
+   "data": "20100614",
+   "hora": "1401",
+   "dia_da_semana": "segunda-feira",
+   "trecho": "O selecionador Carlos Queiroz prefere não comentar a polémica em torno de Nani e preocupar-se apenas com o jogo contra a Costa do Marfim.",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20100614140116/https://aeiou.visao.pt/",
+   "palavra": "selecionador",
+   "pos": 2,
+   "tam": 12
+  },
+  "noites": 3
+ },
+ "expresso": {
+  "nome": "Expresso",
+  "antes": {
+   "data": "20100626",
+   "hora": "1401",
+   "dia_da_semana": "sábado",
+   "trecho": "Primeiro automóvel eléctrico da aliança Renault-Nissan surpreendeu pela positiva duas dezenas de jornalistas europeus, norte-americanos e asiáticos",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20100626140107/https://aeiou.expresso.pt/",
+   "palavra": "eléctrico",
+   "pos": 19,
+   "tam": 9
+  },
+  "depois": {
+   "data": "20100627",
+   "hora": "1401",
+   "dia_da_semana": "domingo",
+   "trecho": "Os tempos de austeridade não afetam todos da mesma forma. O mercado do luxo está a vencer a contenção de gastos.",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20100627140106/https://aeiou.expresso.pt/",
+   "palavra": "afetam",
+   "pos": 29,
+   "tam": 6
+  },
+  "noites": 1
+ },
+ "rtp": {
+  "nome": "RTP",
+  "antes": {
+   "data": "20101221",
+   "hora": "1935",
+   "dia_da_semana": "terça-feira",
+   "trecho": "Bento XVI disse hoje que a Igreja deve reflectir sobre os erros da sua mensagem que permitiram os abusos sexuais contra menores",
+   "tipo": "artigo",
+   "url": "https://arquivo.pt/wayback/20101221193556/https://tv1.rtp.pt/noticias/?t=reformas-na-suica-com-tecto-maximo-de-1700-euros.rtp&headline=20&visual=9&article=390426&tm=7",
+   "palavra": "reflectir",
+   "pos": 39,
+   "tam": 9
+  },
+  "depois": {
+   "data": "20110126",
+   "hora": "0742",
+   "dia_da_semana": "quarta-feira",
+   "trecho": "A reunião de 2011 do Fórum Económico Mundial arranca hoje na estância de inverno suíça de Davos, para refletir sobre soluções para a crise de dívida na zona euro",
+   "tipo": "artigo",
+   "url": "https://arquivo.pt/wayback/20110126074228/https://rtp.pt/noticias/?headline=19&visual=12",
+   "palavra": "refletir",
+   "pos": 102,
+   "tam": 8
+  },
+  "noites": 36
+ },
+ "abola": {
+  "nome": "A Bola",
+  "antes": {
+   "data": "20111231",
+   "hora": "2000",
+   "dia_da_semana": "sábado",
+   "trecho": "Numa escolha que é referência na imprensa nacional, e na desportiva em particular, A BOLA orgulha-se de atribuir ao actual seleccionador nacional a distinção",
+   "tipo": "artigo",
+   "url": "https://arquivo.pt/wayback/20111231200030/https://abola.pt/nnh/ver.aspx?id=307096",
+   "palavra": "actual",
+   "pos": 116,
+   "tam": 6
+  },
+  "depois": {
+   "data": "20120101",
+   "hora": "1602",
+   "dia_da_semana": "domingo",
+   "trecho": "Domingos Paciência compara o momento atual da equipa do Sporting a um bebé com seis meses de idade.",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20120101160208/https://abola.pt/",
+   "palavra": "atual",
+   "pos": 37,
+   "tam": 5
+  },
+  "noites": 1
+ },
+ "dn": {
+  "nome": "Diário de Notícias",
+  "antes": {
+   "data": "20111231",
+   "hora": "2036",
+   "dia_da_semana": "sábado",
+   "trecho": "Água, luz, gás, comunicações, transportes públicos, portagens, rendas, restaurantes ou espectáculos, são alguns dos aumentos garantidos para 2012.",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20111231203637/https://dn.pt/inicio",
+   "palavra": "espectáculos",
+   "pos": 87,
+   "tam": 12
+  },
+  "depois": {
+   "data": "20120101",
+   "hora": "2010",
+   "dia_da_semana": "domingo",
+   "trecho": "há promotoras que estão a reavaliar o mapa de espetáculos por causa de mais um ano de contenção",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20120101201057/https://dn.pt/inicio",
+   "palavra": "espetáculos",
+   "pos": 46,
+   "tam": 11
+  },
+  "noites": 1,
+  "cronista": {
+   "autor": "Ferreira Fernandes",
+   "antes": {
+    "data": "20111231",
+    "hora": "2036",
+    "dia_da_semana": "sábado",
+    "trecho": "Como os pessimistas, hoje vou estar acordado até à meia-noite - eles para terem a certeza que o ano velho foi mesmo embora, eu para ver o novo ano chegar.",
+    "tipo": "capa",
+    "url": "https://arquivo.pt/wayback/20111231203637/https://dn.pt/inicio",
+    "titulo": "O último ano que sou optimista"
+   },
+   "depois": {
+    "data": "20120102",
+    "hora": "1603",
+    "dia_da_semana": "segunda-feira",
+    "trecho": "Como estava no ano passado a dizer, de \"optimista\" passei a otimista. Só não foi de um dia para o outro porque o meu jornal não se publica a 1 de janeiro. Olha, já escrevo os meses só com minúsculas!",
+    "tipo": "secao",
+    "url": "https://arquivo.pt/wayback/20120102160325/https://dn.pt/inicio/default.aspx"
+   }
+  }
+ },
+ "sicn": {
+  "nome": "SIC Notícias",
+  "antes": {
+   "data": "20120101",
+   "hora": "1602",
+   "dia_da_semana": "domingo",
+   "trecho": "Operação Ano Novo em Elvas, GNR não detectou casos de excesso de álcool em seis horas de fiscalização",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20120101160245/https://sicnoticias.sapo.pt/",
+   "palavra": "detectou",
+   "pos": 36,
+   "tam": 8
+  },
+  "depois": {
+   "data": "20120103",
+   "hora": "1602",
+   "dia_da_semana": "terça-feira",
+   "trecho": "Dois cadáveres detetados no mar mas incidentes foram aparentemente distintos",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20120103160259/https://sicnoticias.sapo.pt/",
+   "palavra": "detetados",
+   "pos": 15,
+   "tam": 9
+  },
+  "noites": 2
+ },
+ "jn": {
+  "nome": "Jornal de Notícias",
+  "antes": {
+   "data": "20120218",
+   "hora": "1845",
+   "dia_da_semana": "sábado",
+   "trecho": "O antigo director do Fundo Monetário Internacional Dominique Strauss-Kahn é ouvido, na terça-feira, por inquiridores de Lille (norte de França) sobre o caso de proxenetismo designado Carlton",
+   "tipo": "secao",
+   "url": "https://arquivo.pt/wayback/20120218184540/https://jn.pt/paginainicial/especial.aspx",
+   "palavra": "director",
+   "pos": 9,
+   "tam": 8
+  },
+  "depois": {
+   "data": "20120221",
+   "hora": "1602",
+   "dia_da_semana": "terça-feira",
+   "trecho": "Dominique Strauss-Kahn, antigo diretor-geral do Fundo Monetário Internacional, está a ser ouvido pela polícia em Lille",
+   "tipo": "secao",
+   "url": "https://arquivo.pt/wayback/20120221160231/https://jn.pt/paginainicial",
+   "palavra": "diretor",
+   "pos": 31,
+   "tam": 7
+  },
+  "noites": 3
+ },
+ "aeiou": {
+  "nome": "IOL",
+  "antes": {
+   "data": "20120215",
+   "hora": "1603",
+   "dia_da_semana": "quarta-feira",
+   "trecho": "Domingos tinha tempo para recuperar e ainda atingir alguns objectivos do Sporting?",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20120215160302/https://iol.pt/",
+   "data_declarada": "20120206",
+   "palavra": "objectivos",
+   "pos": 59,
+   "tam": 10
+  },
+  "depois": {
+   "data": "20120220",
+   "hora": "1602",
+   "dia_da_semana": "segunda-feira",
+   "trecho": "Piqué diz que Shakira não afeta o trabalho dele: e você, o que acha?",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20120220160246/https://iol.pt/",
+   "data_declarada": "20120206",
+   "palavra": "afeta",
+   "pos": 26,
+   "tam": 5
+  },
+  "noites": 5
+ },
+ "tvi": {
+  "nome": "TVI24 / TVI",
+  "antes": {
+   "data": "20120217",
+   "hora": "0555",
+   "dia_da_semana": "sexta-feira",
+   "trecho": "se o desemprego afecta os países do sul da Europa porque não apostar em contratar nesses país?",
+   "tipo": "artigo",
+   "url": "https://arquivo.pt/wayback/20120217055516/https://tvi24.iol.pt/aa---videos---economia/schwabisch-hall-alemanha-portugueses-emprego-engenheiros-crise/1325860-5797.html",
+   "palavra": "afecta",
+   "pos": 16,
+   "tam": 6
+  },
+  "depois": {
+   "data": "20120301",
+   "hora": "1915",
+   "dia_da_semana": "quinta-feira",
+   "trecho": "«O segundo semestre foi difícil, o PIB está a cair» e a conjuntura afeta diretamente as empresas nacionais.",
+   "tipo": "artigo",
+   "url": "https://arquivo.pt/wayback/20120301191551/https://tvi24.iol.pt/tecnologia/rosa-cullell-tvi-media-capital-tvi24-media/1329145-4069.html",
+   "palavra": "afeta",
+   "pos": 67,
+   "tam": 5
+  },
+  "noites": 13
+ },
+ "tsf": {
+  "nome": "TSF",
+  "antes": {
+   "data": "20120302",
+   "hora": "1625",
+   "dia_da_semana": "sexta-feira",
+   "trecho": "poderão existir mais razões para além do frio e gripe que justifiquem a actual alta taxa de mortalidade.",
+   "tipo": "artigo",
+   "url": "https://arquivo.pt/wayback/20120302162520/https://tsf.pt/paginainicial/portugal/interior.aspx?content_id=2338107",
+   "palavra": "actual",
+   "pos": 72,
+   "tam": 6
+  },
+  "depois": {
+   "data": "20120303",
+   "hora": "1602",
+   "dia_da_semana": "sábado",
+   "trecho": "Souto Moura considerou não haver alternativa ao atual modelo de escolha do PGR pelo poder político",
+   "tipo": "secao",
+   "url": "https://arquivo.pt/wayback/20120303160239/https://tsf.pt/paginainicial",
+   "palavra": "atual",
+   "pos": 48,
+   "tam": 5
+  },
+  "noites": 1
+ },
+ "cm": {
+  "nome": "Correio da Manhã",
+  "antes": {
+   "data": "20130101",
+   "hora": "0032",
+   "dia_da_semana": "terça-feira",
+   "trecho": "No caso da situação europeia actual, há um que vem de imediato à memória: \"Em casa onde não há pão, todos ralham e ninguém tem razão.\"",
+   "tipo": "artigo",
+   "url": "https://arquivo.pt/wayback/20130101003221/https://cmjornal.xl.pt/imprimir.aspx?channelid=00000093-0000-0000-0000-000000000093&contentid=25a6b38e-d151-4c18-9ed2-7c8ac534ebbe",
+   "data_declarada": "20121219",
+   "palavra": "actual",
+   "pos": 29,
+   "tam": 6
+  },
+  "depois": {
+   "data": "20130111",
+   "hora": "0152",
+   "dia_da_semana": "sexta-feira",
+   "trecho": "o primeiro-ministro, atendendo à atual situação social do País, lhe pediu para ficar no Governo",
+   "tipo": "artigo",
+   "url": "https://arquivo.pt/wayback/20130111015214/https://cmjornal.xl.pt/imprimir.aspx?channelid=00000090-0000-0000-0000-000000000090&contentid=2306bbda-03a6-4026-9d8f-44a49dc4374d",
+   "data_declarada": "20130110",
+   "palavra": "atual",
+   "pos": 33,
+   "tam": 5
+  },
+  "noites": 10
+ },
+ "sol": {
+  "nome": "Sol",
+  "antes": {
+   "data": "20150728",
+   "hora": "2109",
+   "dia_da_semana": "terça-feira",
+   "trecho": "Director do Benfica arrasa Jorge Jesus",
+   "tipo": "artigo",
+   "url": "https://arquivo.pt/wayback/20150728210905/https://sol.pt/sol/tags?tags=benfica",
+   "palavra": "Director",
+   "pos": 0,
+   "tam": 8
+  },
+  "depois": {
+   "data": "20150804",
+   "hora": "0618",
+   "dia_da_semana": "terça-feira",
+   "trecho": "O projeto foi idealizado por Louie Psihoyos, fundador da Oceanic Preservation Society e diretor premiado documentário \"The Cove\", que retrata a indústria de caça dos golfinhos no Japão",
+   "tipo": "artigo",
+   "url": "https://arquivo.pt/wayback/20150804061830/https://sol.pt/noticia/405239",
+   "data_declarada": "20150802",
+   "palavra": "diretor",
+   "pos": 88,
+   "tam": 7
+  },
+  "noites": 7
+ },
+ "i": {
+  "nome": "i",
+  "antes": {
+   "data": "20151221",
+   "hora": "1802",
+   "dia_da_semana": "segunda-feira",
+   "trecho": "O Banif separado dos activos problemáticos foi vendido ao Santander. O Estado fica com 'banco mau'",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20151221180211/https://ionline.pt/",
+   "palavra": "activos",
+   "pos": 21,
+   "tam": 7
+  },
+  "depois": {
+   "data": "20151222",
+   "hora": "1802",
+   "dia_da_semana": "terça-feira",
+   "trecho": "o segundo lugar será agora do Santander Totta, depois da compra dos ativos e passivos do Banif por 150 milhões de euros.",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20151222180209/https://ionline.pt/",
+   "palavra": "ativos",
+   "pos": 68,
+   "tam": 6
+  },
+  "noites": 1
+ },
+ "rr": {
+  "nome": "Renascença",
+  "antes": {
+   "data": "20180131",
+   "hora": "1802",
+   "dia_da_semana": "quarta-feira",
+   "trecho": "Projecto da Quercus arrancou no Marão",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20180131180218/https://rr.sapo.pt/",
+   "palavra": "Projecto",
+   "pos": 0,
+   "tam": 8
+  },
+  "depois": {
+   "data": "20180203",
+   "hora": "1802",
+   "dia_da_semana": "sábado",
+   "trecho": "Projeto do BE prevê mais um parecer prévio antes da morte assistida",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20180203180220/https://rr.sapo.pt/",
+   "palavra": "Projeto",
+   "pos": 0,
+   "tam": 7
+  },
+  "noites": 3
+ },
+ "sabado": {
+  "nome": "Sábado",
+  "antes": {
+   "data": "20181229",
+   "hora": "1800",
+   "dia_da_semana": "sábado",
+   "trecho": "Professores mantêm acções de luta porque nada está ainda resolvido",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20181229180020/https://sabado.pt/",
+   "data_declarada": "20181228",
+   "palavra": "acções",
+   "pos": 19,
+   "tam": 6
+  },
+  "depois": {
+   "data": "20190107",
+   "hora": "1800",
+   "dia_da_semana": "segunda-feira",
+   "trecho": "O francês quis ainda explicar as suas ações através de um vídeo publicado no Facebook.",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20190107180019/https://sabado.pt/",
+   "data_declarada": "20190106",
+   "palavra": "ações",
+   "pos": 38,
+   "tam": 5
+  },
+  "noites": 9
+ },
+ "negocios": {
+  "nome": "Jornal de Negócios",
+  "antes": {
+   "data": "20181225",
+   "hora": "1808",
+   "dia_da_semana": "terça-feira",
+   "trecho": "O antigo comissário europeu e ministro da Defesa foi eleito director-geral da Organização Internacional das Migrações.",
+   "tipo": "artigo",
+   "url": "https://arquivo.pt/wayback/20181225180846/https://jornaldenegocios.pt/weekend/detalhe/as-escolhas-do-negocios-para-as-figuras-acontecimentos-e-negocios-de-2018",
+   "palavra": "director",
+   "pos": 60,
+   "tam": 8
+  },
+  "depois": {
+   "data": "20190103",
+   "hora": "0300",
+   "dia_da_semana": "quinta-feira",
+   "trecho": "\"A aquisição já está concretizada\", disse àquele jornal o diretor do Arquivo Nacional da Torre do Tombo, Silvestre Lacerda.",
+   "tipo": "artigo",
+   "url": "https://arquivo.pt/wayback/20190103030057/https://jornaldenegocios.pt/economia/cultura/detalhe/pergaminho-a-venda-no-olx-ja-esta-nas-maos-do-estado",
+   "data_declarada": "20190102",
+   "palavra": "diretor",
+   "pos": 58,
+   "tam": 7
+  },
+  "noites": 9
+ },
+ "publico": {
+  "nome": "Público",
+  "antes": {
+   "data": "20260622",
+   "hora": "1630",
+   "dia_da_semana": "segunda-feira",
+   "trecho": "Adeptos da selecção portuguesa limpam estádio após jogo no Mundial",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20260622163056/https://publico.pt/",
+   "palavra": "selecção",
+   "pos": 11,
+   "tam": 8
+  }
+ },
+ "economico": {
+  "nome": "Diário Económico",
+  "antes": {
+   "data": "20161002",
+   "hora": "1702",
+   "dia_da_semana": "domingo",
+   "trecho": "Os actos praticados por ex-gestores dos três bancos datam do período 2008-2012, e configuram manipulação de mercado, obstrução à actividade do supervisor e falsificação de contas",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20161002170215/https://economico.sapo.pt/",
+   "palavra": "actividade",
+   "pos": 129,
+   "tam": 10
+  }
+ },
+ "ojogo": {
+  "nome": "O Jogo",
+  "depois": {
+   "data": "20120701",
+   "hora": "1502",
+   "dia_da_semana": "domingo",
+   "trecho": "Pode ser apenas uma curiosidade, mas não é, certamente, de agrado da seleção espanhola: escândalo e título \"rima\" em italiano.",
+   "tipo": "capa",
+   "url": "https://arquivo.pt/wayback/20120701150224/https://ojogo.pt/",
+   "palavra": "seleção",
+   "pos": 69,
+   "tam": 7
+  }
+ }
+}

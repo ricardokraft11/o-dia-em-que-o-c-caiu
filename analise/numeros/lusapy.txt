@@ -1,0 +1,36 @@
+casa: nova antes (n) -> depois (n)
+  expresso    0.5% (873) -> 23.3% (447)
+  visao       0.0% (37) -> 37.9% (248)
+  sicn        0.0% (142) -> 10.1% (89)
+  dn          0.0% (353) -> 5.2% (440)
+  jn          1.4% (143) -> 2.6% (378)
+  tvi         0.3% (317) -> 0.7% (283)
+  aeiou       0.0% (107) -> 0.8% (118)
+  sol         0.0% (365) -> 3.7% (324)
+  i           0.0% (160) -> 14.1% (191)
+  publico     0.2% (651) -> 1.2% (260)
+  negocios    0.1% (816) -> 1.2% (782)
+  economico   2.1% (48) -> 0.0% (263)
+  jeconomico  0.0% (312) -> 0.0% (29)
+  rr          0.0% (134) -> - (0)
+  sabado      0.0% (174) -> 13.4% (462)
+  cm          1.0% (208) -> 4.5% (269)
+  abola       0.8% (357) -> 0.0% (125)
+  tsf         0.0% (151) -> 2.1% (288)
+  rtp         0.0% (373) -> - (0)
+  sapo        0.0% (73) -> 8.8% (57)
+todas: 0.26% (5794) -> 7.50% (5053)
+expresso {'sem Lusa': 191, 'Lusa por perto ou no endereço': 50}
+     20100615 alização há 22 minutos 6 ■ FIFA autoriza Drogba a jogar com proteção ■ Mundial-2010: Actualização permanente . https://aeiou.expresso.pt/
+     20100618  recuperação económica espanhola Madrid, 18 jun (Lusa) -- O diretor do FMI, Dominique Strauss-Kahn, manifestou https://aeiou.expresso.pt/static/rss/economia_23413.xml
+dn {'sem Lusa': 43}
+sapo {'Lusa por perto ou no endereço': 10, 'sem Lusa': 2}
+     20100601 a 1,1% em abril Energia: Vieira da Silva diz que redução da fatura energética deve ser desígnio nacional Euron https://noticias.sapo.pt/economia
+     20100531 20:14 - PT/Vivo: Faria de Oliveira diz que tudo tem preço, "exceto a honra" 20:14 - Desporto: Benfica - Luís F https://noticias.sapo.pt/
+sicn {'sem Lusa': 16}
+visao {'sem Lusa': 157, 'Lusa por perto ou no endereço': 119}
+     20100611 formadores e monitores, a pedido da NATO, deverá suceder ao atual contingente na próxima rotação, no outono. T https://aeiou.visao.pt/static/rss/ultima-hora-lusa_23450.xml
+     20100527 : FC Porto - Pinto da Costa revela que Jesualdo recusou ser diretor técnico Comente SCUT: Protesto contra port https://aeiou.visao.pt/livros-editora-argumentum-lanca-quinta-feira-guarda-vista-do-ceu=f531285
+jn {'sem Lusa': 9, 'Lusa por perto ou no endereço': 1}
+     20100422 iclista suíço Thomas Frei deu positivo a EPO em um controlo efetuado a pedido da federação helvética e recebeu https://jn.sapo.pt/paginainicial
+tvi {'sem Lusa': 2}

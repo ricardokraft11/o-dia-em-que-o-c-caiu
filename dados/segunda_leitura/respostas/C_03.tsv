@@ -1,0 +1,45 @@
+C091	RED	3	
+C092	OPI	3	
+C093	EST	3	
+C094	RED	3	
+C095	FIX	3	
+C096	OPI	1	texto narrativo sobre finais do Europeu na capa; pode ser crónica ou redação
+C097	RED	3	
+C098	RED	3	
+C099	BLO	3	
+C100	OPI	3	
+C101	RED	2	
+C102	RED	3	
+C103	LEI	3	
+C104	OPI	3	
+C105	OPI	1	ensaio/crítica cultural em mais_i, difícil distinguir redação de opinião
+C106	LEI	3	
+C107	RED	2	
+C108	EST	3	
+C109	LEI	3	
+C110	FIX	3	
+C111	EST	3	
+C112	RED	3	
+C113	LEI	3	
+C114	LEI	3	
+C115	LEI	3	
+C116	OUT	1	parece comunicado citado na notícia, mas sem aspas pode ser leitor
+C117	RED	3	
+C118	RED	3	
+C119	RED	3	
+C120	RED	1	texto biográfico sobre Steve Jobs em página de 2011; pode ser editorial, citação ou leitor
+C121	EST	3	
+C122	LEI	3	
+C123	LEI	3	
+C124	OPI	1	análise geopolítica na capa do DN sem assinatura; pode ser opinião ou redação
+C125	OUT	3	
+C126	RED	3	
+C127	LEI	3	
+C128	RED	3	
+C129	OUT	1	chamada externa da Autosport na barra lateral; pode ser agenda/parceiro ou redação
+C130	FIX	3	
+C131	LEI	3	
+C132	RED	3	
+C133	OPI	1	relato na primeira pessoa em Aventura Creoula; pode ser blogue, testemunho ou entrevista
+C134	BLO	3	
+C135	RED	3	

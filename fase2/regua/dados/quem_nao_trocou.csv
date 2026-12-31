@@ -1,0 +1,320 @@
+par,casa,jornal,periodo,A,B,parte_B,lado
+deficientes,cm,Correio da Manhã,2019-2024,5,11,0.688,as duas
+deficientes,dn,Diário de Notícias,2019-2024,7,19,0.731,as duas
+deficientes,jeconomico,Jornal Económico,2019-2024,1,15,0.938,já só B
+deficientes,jn,Jornal de Notícias,2019-2024,8,13,0.619,as duas
+deficientes,lusa,Lusa,2019-2024,11,15,0.577,as duas
+deficientes,nm,Notícias ao Minuto,2019-2024,1,18,0.947,já só B
+deficientes,observador,Observador,2019-2024,3,7,0.700,as duas
+deficientes,rr,Renascença,2019-2024,7,16,0.696,as duas
+deficientes,tsf,TSF,2019-2024,3,8,0.727,as duas
+deficientes,visao,Visão,2019-2024,3,5,0.625,as duas
+orgulhogay,dn,Diário de Notícias,2020-2024,3,10,0.769,as duas
+orgulhogay,lusa,Lusa,2020-2024,7,32,0.821,as duas
+transexual,cm,Correio da Manhã,2020-2024,3,9,0.750,as duas
+transexual,dn,Diário de Notícias,2020-2024,12,19,0.613,as duas
+transexual,i,i,2020-2024,3,5,0.625,as duas
+transexual,jn,Jornal de Notícias,2020-2024,6,7,0.538,as duas
+transexual,lusa,Lusa,2020-2024,4,8,0.667,as duas
+transexual,observador,Observador,2020-2024,5,19,0.792,as duas
+semabrigo,cm,Correio da Manhã,2021-2024,10,1,0.091,continua com A
+semabrigo,dn,Diário de Notícias,2021-2024,44,4,0.083,continua com A
+semabrigo,i,i,2021-2024,33,2,0.057,continua com A
+semabrigo,jn,Jornal de Notícias,2021-2024,33,1,0.029,continua com A
+semabrigo,lusa,Lusa,2021-2024,31,0,0.000,continua com A
+semabrigo,nm,Notícias ao Minuto,2021-2024,8,0,0.000,continua com A
+semabrigo,observador,Observador,2021-2024,13,1,0.071,continua com A
+semabrigo,rr,Renascença,2021-2024,40,6,0.130,as duas
+semabrigo,rtp,RTP,2021-2024,17,3,0.150,as duas
+semabrigo,sapo,SAPO Notícias,2021-2024,21,5,0.192,as duas
+semabrigo,sol,Sol,2021-2024,12,0,0.000,continua com A
+semabrigo,tvi,TVI24 / TVI,2021-2024,10,1,0.091,continua com A
+semabrigo,visao,Visão,2021-2024,11,2,0.154,as duas
+funcpublicos,dinheirovivo,Dinheiro Vivo,2020-2024,9,2,0.182,as duas
+funcpublicos,dn,Diário de Notícias,2020-2024,31,8,0.205,as duas
+funcpublicos,expresso,Expresso,2020-2024,11,2,0.154,as duas
+funcpublicos,jeconomico,Jornal Económico,2020-2024,7,3,0.300,as duas
+funcpublicos,jn,Jornal de Notícias,2020-2024,20,9,0.310,as duas
+funcpublicos,lusa,Lusa,2020-2024,15,10,0.400,as duas
+funcpublicos,observador,Observador,2020-2024,15,4,0.211,as duas
+funcpublicos,publico,Público,2020-2024,7,2,0.222,as duas
+funcpublicos,rr,Renascença,2020-2024,15,4,0.211,as duas
+funcpublicos,sapo,SAPO Notícias,2020-2024,7,3,0.300,as duas
+funcpublicos,tsf,TSF,2020-2024,4,6,0.600,as duas
+funcpublicos,visao,Visão,2020-2024,7,6,0.462,as duas
+colaboradores,aeiou,IOL,2020-2024,18,0,0.000,continua com A
+colaboradores,cm,Correio da Manhã,2020-2024,37,3,0.075,continua com A
+colaboradores,dinheirovivo,Dinheiro Vivo,2020-2024,36,11,0.234,as duas
+colaboradores,dn,Diário de Notícias,2020-2024,79,3,0.037,continua com A
+colaboradores,expresso,Expresso,2020-2024,24,0,0.000,continua com A
+colaboradores,i,i,2020-2024,17,0,0.000,continua com A
+colaboradores,jeconomico,Jornal Económico,2020-2024,85,23,0.213,as duas
+colaboradores,jn,Jornal de Notícias,2020-2024,120,6,0.048,continua com A
+colaboradores,lusa,Lusa,2020-2024,105,9,0.079,continua com A
+colaboradores,negocios,Jornal de Negócios,2020-2024,53,2,0.036,continua com A
+colaboradores,nm,Notícias ao Minuto,2020-2024,18,0,0.000,continua com A
+colaboradores,observador,Observador,2020-2024,15,1,0.062,continua com A
+colaboradores,publico,Público,2020-2024,15,0,0.000,continua com A
+colaboradores,rr,Renascença,2020-2024,38,2,0.050,continua com A
+colaboradores,rtp,RTP,2020-2024,13,0,0.000,continua com A
+colaboradores,sabado,Sábado,2020-2024,11,1,0.083,continua com A
+colaboradores,sapo,SAPO Notícias,2020-2024,34,2,0.056,continua com A
+colaboradores,sicn,SIC Notícias,2020-2024,10,0,0.000,continua com A
+colaboradores,sol,Sol,2020-2024,23,1,0.042,continua com A
+colaboradores,tsf,TSF,2020-2024,12,0,0.000,continua com A
+colaboradores,tvi,TVI24 / TVI,2020-2024,7,2,0.222,as duas
+colaboradores,visao,Visão,2020-2024,37,0,0.000,continua com A
+holanda,abola,A Bola,2021-2024,0,14,1.000,já só B
+holanda,cm,Correio da Manhã,2021-2024,1,10,0.909,já só B
+holanda,dn,Diário de Notícias,2021-2024,8,55,0.873,as duas
+holanda,expresso,Expresso,2021-2024,1,10,0.909,já só B
+holanda,i,i,2021-2024,0,19,1.000,já só B
+holanda,jeconomico,Jornal Económico,2021-2024,3,13,0.812,as duas
+holanda,jn,Jornal de Notícias,2021-2024,1,28,0.966,já só B
+holanda,lusa,Lusa,2021-2024,13,93,0.877,as duas
+holanda,nm,Notícias ao Minuto,2021-2024,1,10,0.909,já só B
+holanda,observador,Observador,2021-2024,3,36,0.923,já só B
+holanda,ojogo,O Jogo,2021-2024,0,12,1.000,já só B
+holanda,record,Record,2021-2024,12,0,0.000,continua com A
+holanda,rr,Renascença,2021-2024,3,27,0.900,já só B
+holanda,rtp,RTP,2021-2024,1,9,0.900,já só B
+holanda,sapo,SAPO Notícias,2021-2024,2,22,0.917,já só B
+holanda,sol,Sol,2021-2024,0,19,1.000,já só B
+holanda,tsf,TSF,2021-2024,0,17,1.000,já só B
+holanda,visao,Visão,2021-2024,7,15,0.682,as duas
+neerlandes,dn,Diário de Notícias,2022-2024,20,11,0.355,as duas
+neerlandes,jeconomico,Jornal Económico,2022-2024,3,5,0.625,as duas
+neerlandes,lusa,Lusa,2022-2024,6,17,0.739,as duas
+neerlandes,observador,Observador,2022-2024,13,7,0.350,as duas
+neerlandes,record,Record,2022-2024,34,0,0.000,continua com A
+neerlandes,sapo,SAPO Notícias,2022-2024,5,6,0.545,as duas
+kiev,abola,A Bola,2022-2024,8,0,0.000,continua com A
+kiev,cm,Correio da Manhã,2022-2024,60,0,0.000,continua com A
+kiev,dinheirovivo,Dinheiro Vivo,2022-2024,11,0,0.000,continua com A
+kiev,dn,Diário de Notícias,2022-2024,367,2,0.005,continua com A
+kiev,expresso,Expresso,2022-2024,13,1,0.071,continua com A
+kiev,i,i,2022-2024,33,2,0.057,continua com A
+kiev,jeconomico,Jornal Económico,2022-2024,20,3,0.130,as duas
+kiev,jn,Jornal de Notícias,2022-2024,84,0,0.000,continua com A
+kiev,lusa,Lusa,2022-2024,322,3,0.009,continua com A
+kiev,negocios,Jornal de Negócios,2022-2024,14,0,0.000,continua com A
+kiev,nm,Notícias ao Minuto,2022-2024,2,65,0.970,já só B
+kiev,observador,Observador,2022-2024,206,0,0.000,continua com A
+kiev,ojogo,O Jogo,2022-2024,8,0,0.000,continua com A
+kiev,record,Record,2022-2024,9,0,0.000,continua com A
+kiev,rr,Renascença,2022-2024,154,1,0.006,continua com A
+kiev,rtp,RTP,2022-2024,45,0,0.000,continua com A
+kiev,sabado,Sábado,2022-2024,11,0,0.000,continua com A
+kiev,sapo,SAPO Notícias,2022-2024,59,0,0.000,continua com A
+kiev,sicn,SIC Notícias,2022-2024,39,0,0.000,continua com A
+kiev,sol,Sol,2022-2024,38,1,0.026,continua com A
+kiev,tsf,TSF,2022-2024,76,0,0.000,continua com A
+kiev,tvi,TVI24 / TVI,2022-2024,30,0,0.000,continua com A
+kiev,visao,Visão,2022-2024,42,0,0.000,continua com A
+birmania,cm,Correio da Manhã,2018-2023,1,10,0.909,já só B
+birmania,dn,Diário de Notícias,2018-2023,8,21,0.724,as duas
+birmania,expresso,Expresso,2018-2023,1,7,0.875,as duas
+birmania,jn,Jornal de Notícias,2018-2023,0,15,1.000,já só B
+birmania,lusa,Lusa,2018-2023,6,48,0.889,as duas
+birmania,observador,Observador,2018-2023,0,12,1.000,já só B
+birmania,rr,Renascença,2018-2023,1,40,0.976,já só B
+birmania,tsf,TSF,2018-2023,0,9,1.000,já só B
+pedofilia,cm,Correio da Manhã,2020-2024,5,7,0.583,as duas
+pedofilia,dn,Diário de Notícias,2020-2024,16,72,0.818,as duas
+pedofilia,expresso,Expresso,2020-2024,3,17,0.850,as duas
+pedofilia,i,i,2020-2024,2,19,0.905,já só B
+pedofilia,jn,Jornal de Notícias,2020-2024,10,29,0.744,as duas
+pedofilia,lusa,Lusa,2020-2024,6,15,0.714,as duas
+pedofilia,observador,Observador,2020-2024,12,11,0.478,as duas
+pedofilia,rr,Renascença,2020-2024,6,34,0.850,as duas
+pedofilia,rtp,RTP,2020-2024,3,5,0.625,as duas
+pedofilia,sapo,SAPO Notícias,2020-2024,2,11,0.846,as duas
+pedofilia,sol,Sol,2020-2024,6,12,0.667,as duas
+pedofilia,tsf,TSF,2020-2024,0,8,1.000,já só B
+pedofilia,tvi,TVI24 / TVI,2020-2024,1,7,0.875,as duas
+daesh,abola,A Bola,2016-2017,31,10,0.244,as duas
+daesh,aeiou,IOL,2016-2017,37,0,0.000,continua com A
+daesh,cm,Correio da Manhã,2016-2017,10,244,0.961,já só B
+daesh,dn,Diário de Notícias,2016-2017,278,14,0.048,continua com A
+daesh,economico,Diário Económico,2016-2017,93,132,0.587,as duas
+daesh,expresso,Expresso,2016-2017,61,146,0.705,as duas
+daesh,i,i,2016-2017,24,6,0.200,as duas
+daesh,jn,Jornal de Notícias,2016-2017,252,14,0.053,continua com A
+daesh,lusa,Lusa,2016-2017,11,1,0.083,continua com A
+daesh,negocios,Jornal de Negócios,2016-2017,2,14,0.875,as duas
+daesh,nm,Notícias ao Minuto,2016-2017,43,12,0.218,as duas
+daesh,observador,Observador,2016-2017,100,23,0.187,as duas
+daesh,ojogo,O Jogo,2016-2017,26,8,0.235,as duas
+daesh,publico,Público,2016-2017,59,29,0.330,as duas
+daesh,rr,Renascença,2016-2017,85,1,0.012,continua com A
+daesh,rtp,RTP,2016-2017,48,1,0.020,continua com A
+daesh,sabado,Sábado,2016-2017,49,15,0.234,as duas
+daesh,sicn,SIC Notícias,2016-2017,9,317,0.972,já só B
+daesh,sol,Sol,2016-2017,14,4,0.222,as duas
+daesh,tsf,TSF,2016-2017,12,62,0.838,as duas
+daesh,tvi,TVI24 / TVI,2016-2017,42,0,0.000,continua com A
+daesh,visao,Visão,2016-2017,38,20,0.345,as duas
+crise_clima,aeiou,IOL,2019-2024,16,2,0.111,as duas
+crise_clima,cm,Correio da Manhã,2019-2024,20,2,0.091,continua com A
+crise_clima,dinheirovivo,Dinheiro Vivo,2019-2024,10,1,0.091,continua com A
+crise_clima,dn,Diário de Notícias,2019-2024,207,23,0.100,continua com A
+crise_clima,expresso,Expresso,2019-2024,25,4,0.138,as duas
+crise_clima,i,i,2019-2024,14,5,0.263,as duas
+crise_clima,jeconomico,Jornal Económico,2019-2024,75,1,0.013,continua com A
+crise_clima,jn,Jornal de Notícias,2019-2024,77,14,0.154,as duas
+crise_clima,lusa,Lusa,2019-2024,85,16,0.158,as duas
+crise_clima,negocios,Jornal de Negócios,2019-2024,38,0,0.000,continua com A
+crise_clima,nm,Notícias ao Minuto,2019-2024,11,0,0.000,continua com A
+crise_clima,observador,Observador,2019-2024,79,3,0.037,continua com A
+crise_clima,publico,Público,2019-2024,24,11,0.314,as duas
+crise_clima,rr,Renascença,2019-2024,72,14,0.163,as duas
+crise_clima,rtp,RTP,2019-2024,14,7,0.333,as duas
+crise_clima,sabado,Sábado,2019-2024,24,1,0.040,continua com A
+crise_clima,sapo,SAPO Notícias,2019-2024,41,9,0.180,as duas
+crise_clima,sicn,SIC Notícias,2019-2024,11,0,0.000,continua com A
+crise_clima,sol,Sol,2019-2024,11,5,0.312,as duas
+crise_clima,tsf,TSF,2019-2024,25,1,0.038,continua com A
+crise_clima,tvi,TVI24 / TVI,2019-2024,7,1,0.125,as duas
+crise_clima,visao,Visão,2019-2024,90,7,0.072,continua com A
+incendios,aeiou,IOL,2018-2024,5,3,0.375,as duas
+incendios,cm,Correio da Manhã,2018-2024,12,5,0.294,as duas
+incendios,dn,Diário de Notícias,2018-2024,31,12,0.279,as duas
+incendios,i,i,2018-2024,22,1,0.043,continua com A
+incendios,jeconomico,Jornal Económico,2018-2024,22,6,0.214,as duas
+incendios,jn,Jornal de Notícias,2018-2024,26,8,0.235,as duas
+incendios,lusa,Lusa,2018-2024,90,13,0.126,as duas
+incendios,negocios,Jornal de Negócios,2018-2024,8,2,0.200,as duas
+incendios,nm,Notícias ao Minuto,2018-2024,12,1,0.077,continua com A
+incendios,observador,Observador,2018-2024,17,5,0.227,as duas
+incendios,publico,Público,2018-2024,14,8,0.364,as duas
+incendios,rr,Renascença,2018-2024,31,17,0.354,as duas
+incendios,rtp,RTP,2018-2024,7,4,0.364,as duas
+incendios,sabado,Sábado,2018-2024,11,0,0.000,continua com A
+incendios,sapo,SAPO Notícias,2018-2024,35,11,0.239,as duas
+incendios,sol,Sol,2018-2024,19,0,0.000,continua com A
+incendios,tsf,TSF,2018-2024,21,6,0.222,as duas
+incendios,visao,Visão,2018-2024,7,1,0.125,as duas
+mpox,rr,Renascença,2023-2024,3,13,0.812,as duas
+mpox,sapo,SAPO Notícias,2023-2024,1,7,0.875,as duas
+mpox,sol,Sol,2023-2024,0,17,1.000,já só B
+eutanasia,aeiou,IOL,2018-2024,10,0,0.000,continua com A
+eutanasia,cm,Correio da Manhã,2018-2024,8,0,0.000,continua com A
+eutanasia,dn,Diário de Notícias,2018-2024,192,10,0.050,continua com A
+eutanasia,expresso,Expresso,2018-2024,25,1,0.038,continua com A
+eutanasia,i,i,2018-2024,15,1,0.062,continua com A
+eutanasia,jeconomico,Jornal Económico,2018-2024,84,2,0.023,continua com A
+eutanasia,jn,Jornal de Notícias,2018-2024,90,12,0.118,as duas
+eutanasia,lusa,Lusa,2018-2024,47,9,0.161,as duas
+eutanasia,negocios,Jornal de Negócios,2018-2024,29,0,0.000,continua com A
+eutanasia,nm,Notícias ao Minuto,2018-2024,31,0,0.000,continua com A
+eutanasia,observador,Observador,2018-2024,30,0,0.000,continua com A
+eutanasia,publico,Público,2018-2024,9,0,0.000,continua com A
+eutanasia,rr,Renascença,2018-2024,587,15,0.025,continua com A
+eutanasia,rtp,RTP,2018-2024,14,2,0.125,as duas
+eutanasia,sabado,Sábado,2018-2024,26,3,0.103,as duas
+eutanasia,sapo,SAPO Notícias,2018-2024,9,1,0.100,continua com A
+eutanasia,sol,Sol,2018-2024,33,0,0.000,continua com A
+eutanasia,tsf,TSF,2018-2024,33,1,0.029,continua com A
+eutanasia,tvi,TVI24 / TVI,2018-2024,19,0,0.000,continua com A
+eutanasia,visao,Visão,2018-2024,67,15,0.183,as duas
+animais,aeiou,IOL,2018-2024,11,1,0.083,continua com A
+animais,cm,Correio da Manhã,2018-2024,15,8,0.348,as duas
+animais,dn,Diário de Notícias,2018-2024,20,10,0.333,as duas
+animais,i,i,2018-2024,5,4,0.444,as duas
+animais,jeconomico,Jornal Económico,2018-2024,12,6,0.333,as duas
+animais,jn,Jornal de Notícias,2018-2024,19,26,0.578,as duas
+animais,lusa,Lusa,2018-2024,3,7,0.700,as duas
+animais,nm,Notícias ao Minuto,2018-2024,9,1,0.100,continua com A
+animais,observador,Observador,2018-2024,6,7,0.538,as duas
+animais,rr,Renascença,2018-2024,8,4,0.333,as duas
+animais,rtp,RTP,2018-2024,0,10,1.000,já só B
+animais,sabado,Sábado,2018-2024,6,11,0.647,as duas
+animais,sicn,SIC Notícias,2018-2024,4,4,0.500,as duas
+animais,tsf,TSF,2018-2024,2,8,0.800,as duas
+animais,visao,Visão,2018-2024,34,7,0.171,as duas
+penalty,abola,A Bola,2018-2024,0,53,1.000,já só B
+penalty,aeiou,IOL,2018-2024,0,26,1.000,já só B
+penalty,cm,Correio da Manhã,2018-2024,0,24,1.000,já só B
+penalty,dn,Diário de Notícias,2018-2024,1,61,0.984,já só B
+penalty,expresso,Expresso,2018-2024,0,11,1.000,já só B
+penalty,jn,Jornal de Notícias,2018-2024,3,41,0.932,já só B
+penalty,lusa,Lusa,2018-2024,0,67,1.000,já só B
+penalty,negocios,Jornal de Negócios,2018-2024,0,25,1.000,já só B
+penalty,nm,Notícias ao Minuto,2018-2024,0,33,1.000,já só B
+penalty,observador,Observador,2018-2024,4,63,0.940,já só B
+penalty,ojogo,O Jogo,2018-2024,0,141,1.000,já só B
+penalty,publico,Público,2018-2024,0,21,1.000,já só B
+penalty,record,Record,2018-2024,0,300,1.000,já só B
+penalty,rr,Renascença,2018-2024,2,75,0.974,já só B
+penalty,rtp,RTP,2018-2024,0,14,1.000,já só B
+penalty,sabado,Sábado,2018-2024,0,27,1.000,já só B
+penalty,sapo,SAPO Notícias,2018-2024,0,13,1.000,já só B
+penalty,tsf,TSF,2018-2024,0,44,1.000,já só B
+penalty,tvi,TVI24 / TVI,2018-2024,0,14,1.000,já só B
+derbi,abola,A Bola,2019-2024,0,26,1.000,já só B
+derbi,aeiou,IOL,2019-2024,1,27,0.964,já só B
+derbi,cm,Correio da Manhã,2019-2024,0,17,1.000,já só B
+derbi,dn,Diário de Notícias,2019-2024,0,58,1.000,já só B
+derbi,jn,Jornal de Notícias,2019-2024,0,36,1.000,já só B
+derbi,lusa,Lusa,2019-2024,2,58,0.967,já só B
+derbi,negocios,Jornal de Negócios,2019-2024,0,8,1.000,já só B
+derbi,nm,Notícias ao Minuto,2019-2024,1,44,0.978,já só B
+derbi,observador,Observador,2019-2024,2,17,0.895,as duas
+derbi,ojogo,O Jogo,2019-2024,0,50,1.000,já só B
+derbi,record,Record,2019-2024,0,302,1.000,já só B
+derbi,rr,Renascença,2019-2024,0,39,1.000,já só B
+derbi,rtp,RTP,2019-2024,0,10,1.000,já só B
+derbi,sabado,Sábado,2019-2024,0,30,1.000,já só B
+derbi,sol,Sol,2019-2024,1,11,0.917,já só B
+derbi,tsf,TSF,2019-2024,0,28,1.000,já só B
+videoarbitro,abola,A Bola,2019-2024,0,24,1.000,já só B
+videoarbitro,aeiou,IOL,2019-2024,0,8,1.000,já só B
+videoarbitro,cm,Correio da Manhã,2019-2024,1,7,0.875,as duas
+videoarbitro,dn,Diário de Notícias,2019-2024,2,26,0.929,já só B
+videoarbitro,jeconomico,Jornal Económico,2019-2024,1,12,0.923,já só B
+videoarbitro,jn,Jornal de Notícias,2019-2024,3,28,0.903,já só B
+videoarbitro,lusa,Lusa,2019-2024,5,14,0.737,as duas
+videoarbitro,nm,Notícias ao Minuto,2019-2024,0,16,1.000,já só B
+videoarbitro,observador,Observador,2019-2024,0,33,1.000,já só B
+videoarbitro,ojogo,O Jogo,2019-2024,6,49,0.891,as duas
+videoarbitro,record,Record,2019-2024,6,150,0.962,já só B
+videoarbitro,rr,Renascença,2019-2024,1,39,0.975,já só B
+videoarbitro,sabado,Sábado,2019-2024,3,7,0.700,as duas
+videoarbitro,sapo,SAPO Notícias,2019-2024,1,9,0.900,já só B
+videoarbitro,tsf,TSF,2019-2024,4,7,0.636,as duas
+internet,aeiou,IOL,2018-2024,19,8,0.296,as duas
+internet,cm,Correio da Manhã,2018-2024,72,21,0.226,as duas
+internet,dinheirovivo,Dinheiro Vivo,2018-2024,11,23,0.676,as duas
+internet,dn,Diário de Notícias,2018-2024,101,164,0.619,as duas
+internet,expresso,Expresso,2018-2024,17,28,0.622,as duas
+internet,i,i,2018-2024,3,11,0.786,as duas
+internet,jeconomico,Jornal Económico,2018-2024,52,76,0.594,as duas
+internet,jn,Jornal de Notícias,2018-2024,134,41,0.234,as duas
+internet,lusa,Lusa,2018-2024,28,27,0.491,as duas
+internet,negocios,Jornal de Negócios,2018-2024,28,45,0.616,as duas
+internet,nm,Notícias ao Minuto,2018-2024,31,23,0.426,as duas
+internet,observador,Observador,2018-2024,10,32,0.762,as duas
+internet,publico,Público,2018-2024,20,4,0.167,as duas
+internet,record,Record,2018-2024,7,11,0.611,as duas
+internet,rr,Renascença,2018-2024,24,94,0.797,as duas
+internet,rtp,RTP,2018-2024,11,8,0.421,as duas
+internet,sabado,Sábado,2018-2024,93,19,0.170,as duas
+internet,sapo,SAPO Notícias,2018-2024,20,37,0.649,as duas
+internet,sicn,SIC Notícias,2018-2024,13,20,0.606,as duas
+internet,sol,Sol,2018-2024,6,9,0.600,as duas
+internet,tsf,TSF,2018-2024,21,14,0.400,as duas
+internet,tvi,TVI24 / TVI,2018-2024,12,25,0.676,as duas
+internet,visao,Visão,2018-2024,46,71,0.607,as duas
+fakenews,dn,Diário de Notícias,2018-2020,23,231,0.909,já só B
+fakenews,expresso,Expresso,2018-2020,13,12,0.480,as duas
+fakenews,jeconomico,Jornal Económico,2018-2020,14,23,0.622,as duas
+fakenews,jn,Jornal de Notícias,2018-2020,9,18,0.667,as duas
+fakenews,lusa,Lusa,2018-2020,3,7,0.700,as duas
+fakenews,negocios,Jornal de Negócios,2018-2020,4,14,0.778,as duas
+fakenews,nm,Notícias ao Minuto,2018-2020,6,5,0.455,as duas
+fakenews,observador,Observador,2018-2020,8,18,0.692,as duas
+fakenews,rr,Renascença,2018-2020,7,25,0.781,as duas
+fakenews,rtp,RTP,2018-2020,1,10,0.909,já só B
+fakenews,sabado,Sábado,2018-2020,5,24,0.828,as duas
+fakenews,tsf,TSF,2018-2020,4,7,0.636,as duas
+fakenews,visao,Visão,2018-2020,10,15,0.600,as duas

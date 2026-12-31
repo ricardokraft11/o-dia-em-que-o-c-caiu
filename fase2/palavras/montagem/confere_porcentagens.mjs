@@ -1,0 +1,16 @@
+/* confere_porcentagens.mjs: conta de novo, trecho a trecho, e arredonda só no fim, com inteiros. Compara com cada porcentagem que a página mostra (a frase, a tabela por ano, os verbos) e diz quantas sairiam erradas se viessem de uma fração já arredondada a três casas. */
+import { readFileSync } from 'node:fs'; import vm from 'node:vm';
+const R = new URL('../', import.meta.url), le = f => readFileSync(new URL(f, R), 'utf8'), J = f => JSON.parse(le('dados/' + f + '.json')), m = vm.createContext({}); vm.runInContext(le('textos.js').replace("'use strict';", '') + ';this.Le=Le;this.F=FRASES', m); const { Le, F } = m, I = J('indice');
+const cem = (b, n) => Math.floor((200 * b + n) / (2 * n)), ano = d => new Date(Date.UTC(2006, 0, 1) + d * 864e5).getUTCFullYear(), nu = h => h.replace(/<[^>]+>/g, '|');
+let vistas = 0, mudam = 0, tres = 0, anosMal = 0; const quais = [], deTres = [];
+for (const p of I) {
+  const C = {}; for (const j of J(p.id).jornais) for (const [d, lado] of j.t) (C[ano(d)] ||= [0, 0])[lado]++;
+  for (const [y, a, b] of p.anos) { const c = C[y] || [0, 0]; if (c[0] !== a || c[1] !== b) { anosMal++; quais.push(`${p.id} ${y}: ficheiro ${a}/${b}, trechos ${c}`); } }
+  const prova = (onde, mostra, b, n) => { vistas++; const certo = cem(b, n), t = Math.round(Math.round(1000 * b / n) / 10); if (mostra !== certo) { mudam++; quais.push(`${p.id} ${onde}: mostra ${mostra}, são ${certo} (${b} de ${n})`); } if (t !== certo) { tres++; deTres.push(`${p.id} ${onde}: ${b}/${n} dá ${certo}; com três casas, ${t}`); } };
+  const soma = (de, ate, l) => { let s = 0; for (const y in C) if (+y >= de && +y <= ate) s += C[y][l]; return s; };
+  for (const x of le('textos.js').split('\n').find(l => l.trim().startsWith(p.id + ':')).matchAll(/\{([ab]) (\d*)(-?)(\d*)\}/g)) { const de = +x[2] || Le.INICIO, ate = x[3] ? +x[4] : +x[2], A = soma(de, ate, 0), B = soma(de, ate, 1), t = Le.frase({ ...p }); const v = cem(x[1] === 'a' ? A : B, A + B); if (!new RegExp(`(^|\\D)${v}(\\D|$)`).test(nu(t))) { mudam++; quais.push(`${p.id} frase ${x[0]}: são ${v}, e a frase não o tem`); } vistas++; if (Math.round(Math.round(1000 * (x[1] === 'a' ? A : B) / (A + B)) / 10) !== v) { tres++; deTres.push(`${p.id} frase ${x[0]}: ${v}`); } }
+  for (const l of Le.tabela(p).matchAll(/<th scope="row">(\d+)<\/th><td>[\d.]+<\/td><td>[\d.]+<\/td><td>(\d+)<\/td>/g)) { const [a, b] = C[l[1]]; prova('tabela ' + l[1], +l[2], b, a + b); }
+}
+const V = J('verbos').verbos, T = [...Le.tabelaVerbos(V).matchAll(/<th scope="row">\w+<\/th><td>[\d.]+<\/td><td>(\d+)<\/td><td>(\d+)<\/td>/g)];
+V.forEach((v, i) => { const L = J('verbo_' + v.id), s = L.reduce((t, x) => t + x[1], 0), b = 100 * s / L.length; vistas += 2; if (L.length !== v.n || +T[i][2] !== Math.round(b) || +T[i][1] !== Math.round(100 - b)) { mudam++; quais.push(`verbo ${v.id}: mostra ${T[i][1]} e ${T[i][2]}, são ${100 - b} e ${b}`); } console.log(`${v.verbo}: ${s.toFixed(2)} de ${L.length} = ${b.toFixed(2)}; a página mostra ${T[i][2]} (e ${T[i][1]})`); });
+console.log(`${vistas} porcentagens contadas de novo; ${mudam} mudam; ${anosMal} anos com contagem diferente dos trechos; ${tres} sairiam erradas de uma fração com três casas`); [...quais, ...deTres].forEach(x => console.log(' ', x)); process.exitCode = mudam + anosMal ? 1 : 0;

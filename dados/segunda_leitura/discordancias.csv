@@ -1,0 +1,204 @@
+pacote,n,grupo,primeira,segunda,tipo_ou_confianca,nota
+A,23,controlo-nome,N,S,texto,
+A,150,amostra,S,N,texto,nome próprio de departamento municipal
+A,195,amostra,S,N,texto,nome próprio de organismo público (DGAE)
+A,241,controlo-nome,N,S,texto,
+A,243,controlo-nome,N,S,texto,
+B,11,,CIT,CON,3,
+B,20,,IND,AGE,1,"notícia cultural no Público em 2012 com grafia nova; estilo de despacho da Lusa, sem assinatura pode ser RED"
+B,21,,CON,RED,1,chamada de música na capa do P3 sem assinatura; pode ser redação do P3 ou colaborador
+B,25,,IND,ERR,3,
+B,26,,IND,NOM,1,Central Termoelétrica de Sines pode ser nome próprio da infraestrutura ou lapso de redação/agência
+B,27,,CIT,AGN,2,
+B,30,,IND,RED,1,"título de notícia na capa, mas Ártico é também topónimo/nome próprio"
+B,42,,CON,AGE,2,
+B,46,,IND,RED,3,
+B,52,,CIT,RED,1,"título nas Últimas com expressão entre aspas; pode ser lapso de redação, Lusa ou citação"
+B,54,,CON,RED,2,
+B,58,,IND,OPI,3,
+B,60,,IND,OPI,3,
+B,64,,IND,RED,1,título de notícia de última hora na capa; pode ser lapso de redação ou despacho da Lusa
+B,69,,OPI,CIT,3,
+B,70,,OPI,BRA,1,etiqueta de profissão de colunista brasileiro (Antônio Grassi) no índice de Opinião; fronteira BRA/OPI/SER
+B,72,,IND,OPI,3,
+B,74,,IND,AGE,1,notícia cultural em 2013 com estilo de despacho da Lusa; sem assinatura pode ser RED ou BRA
+B,82,,OPI,CIT,3,
+B,87,,IND,AGE,1,manchete regional nas Últimas com estilo de despacho da Lusa; sem assinatura pode ser RED
+B,88,,IND,AGE,3,
+B,102,,RED,VID,1,"legenda de foto na capa com ""activistas"" na grafia antiga; ""Ártico"" é lapso em topónimo (VID/NOM)"
+B,103,,OPI,RED,2,
+B,111,,IND,RED,1,"título de notícia desportiva em ""Seguinte""; pode ser redação ou despacho da Lusa"
+B,115,,AO,ERR,1,"""óticas de som"" é o adjetivo auditivo (não ""ópticas""), dentro de texto sobre o Acordo (ERR/AO)"
+B,119,,IND,AGE,1,título regional nas Últimas às 01:17 com estilo de despacho da Lusa; pode ser AGE ou RED
+B,120,,IND,RED,2,
+B,121,,IND,NOM,1,Central Termoelétrica de Sines pode ser nome próprio da infraestrutura ou lapso de redação/agência
+B,123,,IND,OPI,3,
+B,126,,IND,RED,2,
+B,128,,IND,RED,3,
+B,130,,IND,AGE,1,manchete nas Últimas às 00:53 com estilo de despacho da Lusa; sem assinatura pode ser RED
+B,135,,IND,CON,1,artigo jurídico assinado por duas advogadas no Ímpar; fronteira CON/OPI
+B,137,,IND,AGE,1,"mesma notícia cultural de 2013 de B074, estilo de despacho da Lusa; sem assinatura pode ser RED"
+B,143,,IND,NOM,1,Central Termoelétrica de Sines pode ser nome próprio da infraestrutura ou lapso de redação/agência
+B,148,,RED,PUB,1,rubrica de marca Sony Awards na capa do P3 promovendo concurso; fronteira PUB/CON/RED
+B,149,,OPI,NOM,2,
+B,151,,IND,RED,1,manchete de política na capa do Público em abril de 2011; pode ser lapso da redação ou Lusa
+B,159,,IND,RED,2,
+B,162,,IND,CON,3,
+B,164,,IND,AGE,1,título telegráfico no bloco Últimas com estilo da Lusa; sem assinatura pode ser RED
+B,167,,CIT,AGE,1,fala oral transcrita entre aspas em notícia política; provável despacho da Lusa ou lapso da redação (AGE/RED/CIT)
+B,176,,IND,OPI,3,
+B,182,,CON,OPI,2,
+B,184,,CON,RED,3,
+B,185,,IND,AGE,1,manchete regional nas Últimas com estilo da Lusa; sem assinatura pode ser RED
+B,186,,IND,AGE,1,título no bloco Últimas com estilo da Lusa; sem assinatura pode ser RED
+B,191,,IND,OPI,3,
+B,192,,IND,AGE,1,título no bloco Últimas com estilo da Lusa; sem assinatura pode ser RED
+B,193,,CON,AGE,2,
+B,200,,IND,RED,1,notícia desportiva no P3 sem assinatura; pode ser redação do P3 ou despacho da Lusa
+B,203,,IND,RED,3,
+B,218,,CIT,CON,3,
+B,220,,IND,OPI,2,
+B,229,,IND,AGE,3,
+B,231,,IND,AGE,1,título cultural em lista lateral sobre prémio Oceanos; pode ser despacho da Lusa ou lapso da redação
+B,246,,NOM,AGE,1,título de última hora às 00:58; pode ser despacho da Lusa ou lapso da redação
+B,251,,RED,VID,1,"legenda de foto na capa com grafia antiga ""Activistas""/""acção""; ""Ártico"" é lapso em topónimo (VID/NOM)"
+B,261,,IND,RED,1,título nas Últimas; pode ser lapso da redação ou despacho da Lusa
+B,265,,BRA,CIT,2,
+B,268,,IND,AGE,1,título no bloco Últimas com estilo da Lusa; sem assinatura pode ser RED
+B,270,,OPI,RED,2,
+B,272,,CIT,AGE,1,"notícia de março de 2010 com grafia nova ""atual""/""veem"" em fala transcrita; provável Lusa (AGE/RED/CIT)"
+B,275,,CON,RED,2,
+B,280,,RED,SER,2,
+B,285,,OPI,CIT,3,
+B,286,,CON,CIT,2,
+B,290,,CIT,NOM,2,
+B,295,,CON,RED,2,
+B,297,,OPI,NOM,2,
+B,310,,OPI,CIT,3,
+B,320,,IND,RED,1,"sinopse de podcast/rubrica com Inês Meneses na capa; pode ser chamada editorial, patrocinado ou autor"
+B,326,,IND,AGE,1,"notícia de sociedade em 2012 com ""correção"" e ""diretora"" sem assinatura; provável Lusa ou lapso da redação"
+B,331,,IND,RED,2,
+B,333,,IND,RED,1,notícia desportiva no P3 sem assinatura; pode ser redação do P3 ou despacho da Lusa
+B,335,,RED,CON,3,
+B,340,,IND,CON,3,
+B,341,,IND,AGE,1,"mesma notícia cultural de 2013 de B074/B137, estilo da Lusa; sem assinatura pode ser RED"
+B,344,,IND,CON,3,
+B,345,,IND,RED,2,
+B,347,,CON,OPI,2,
+B,349,,CON,RED,2,
+B,375,,IND,OPI,2,
+B,384,,IND,RED,3,
+B,393,,IND,AGE,1,notícia política sobre discurso de Marcelo com estilo da Lusa; sem assinatura pode ser RED
+B,398,,AO,CON,1,chamada do suplemento satírico Inimigo Público na capa; fronteira CON/OPI/RED
+B,399,,IND,OPI,3,
+B,402,,IND,AGE,1,título nas Últimas; pode ser despacho da Lusa ou lapso da redação
+B,404,,OPI,CIT,3,
+B,407,,IND,OPI,2,
+B,413,,NOM,RED,2,
+B,415,,IND,LEI,1,comentário informal sobre jogo do Sporting em /desporto; pode ser comentário de leitor ou blogue/opinião
+B,424,,OPI,ERR,3,
+B,428,,OPI,NOM,1,nome próprio de organismo público (DGEEC) dentro de artigo de opinião já em AO90; fronteira NOM/OPI
+B,430,,IND,LEI,3,
+B,435,,CON,RED,2,
+B,449,,CON,NOM,3,
+B,461,,IND,AGE,1,título económico na capa com estilo de despacho da Lusa; sem assinatura pode ser RED
+B,465,,AO,ERR,1,"o próprio texto explica que ""ótico"" (auditivo) já tinha esta grafia antes do AO; fronteira ERR/AO"
+B,470,,CON,OPI,2,
+B,473,,BRA,NOM,2,
+B,482,,IND,AGE,3,
+B,483,,IND,AGE,3,
+B,488,,RED,SER,2,
+B,508,,IND,RED,1,título nas Últimas; pode ser lapso da redação ou despacho da Lusa
+B,511,,IND,OPI,2,
+B,515,,OPI,CIT,3,
+B,516,,IND,RED,3,
+B,519,,IND,OPI,3,
+B,530,,IND,RED,3,
+B,534,,CIT,RED,2,
+B,538,,AO,ERR,1,"""ótico"" auditivo já tinha esta grafia antes do AO, citado em texto sobre o Acordo; fronteira ERR/AO"
+B,541,,OPI,CIT,3,
+B,546,,CON,CIT,2,
+B,547,,IND,CON,1,artigo em Ciência sobre o Human Brain Project com tom de ensaio académico; pode ser CON ou OPI
+B,550,,RED,OPI,1,texto sobre hortas urbanas e eleições autárquicas no P3 em tom de opinião/ensaio; fronteira OPI/RED/CON
+B,554,,NOM,RED,2,
+B,561,,IND,RED,1,título de notícia de Sociedade na capa; pode ser lapso da redação ou despacho da Lusa
+B,572,,IND,AGE,3,
+B,574,,CIT,RED,1,palavra entre aspas na mesma notícia de B126 que já misturava grafias; fronteira RED/CIT/AGE
+B,578,,IND,CON,3,
+B,582,,IND,RED,1,notícia desportiva no P3 sem assinatura; pode ser redação do P3 ou despacho da Lusa
+B,592,,RED,SER,2,
+B,593,,IND,OPI,3,
+B,594,,CIT,ERR,2,
+B,595,,NOM,RED,2,
+B,598,,CIT,AGE,1,"notícia local sobre Viseu com fala entre aspas em estilo da Lusa; pode ser AGE, CIT ou RED"
+B,600,,IND,RED,3,
+B,601,,IND,RED,3,
+B,610,,IND,AGE,1,"título e entrada de notícia económica com ""eletricidade"" e ""elétricos"" sem assinatura; pode ser Lusa ou redação"
+B,614,,CIT,AGE,1,"notícia local de Viana do Castelo com fala entre aspas em estilo da Lusa; pode ser AGE, CIT ou RED"
+B,616,,IND,SER,2,
+B,617,,IND,RED,1,manchete de economia na capa do Público em junho de 2010; pode ser lapso da redação ou despacho da Lusa
+B,623,,CON,OPI,2,
+B,624,,OPI,AGE,1,título cultural nas Últimas; pode ser despacho da Lusa ou lapso da redação
+B,639,,IND,RED,1,título económico nas Últimas; pode ser lapso da redação ou despacho da Lusa
+B,641,,IND,RED,2,
+B,645,,IND,AGE,1,mesmo título económico de B610 sem assinatura; pode ser Lusa ou redação
+B,650,,AGE,RED,2,
+B,657,,LEI,ERR,3,
+B,666,,CON,RED,2,
+B,673,,IND,OPI,3,
+B,679,,RED,OPI,3,
+B,680,,RED,OPI,2,
+B,683,,IND,RED,1,"notícia assinada por Liliana Borges; ""Central Termoelétrica de Sines"" pode ser nome próprio ou lapso (RED/NOM)"
+B,685,,IND,AGE,1,"notícia económica em julho de 2010 sem assinatura; estilo de despacho da Lusa, pode ser AGE ou RED"
+B,692,,CON,RED,2,
+B,699,,CIT,RED,3,
+B,702,,IND,AGE,3,
+B,705,,IND,RED,1,título económico nas Últimas; pode ser lapso da redação ou despacho da Lusa
+B,712,,IND,AGE,1,título no bloco Últimas em abril de 2011 com estilo da Lusa; pode ser AGE ou RED
+B,715,,IND,RED,3,
+B,720,,IND,AGE,1,notícia judicial regional sobre Monchique em estilo de despacho da Lusa; sem assinatura pode ser RED
+B,722,,IND,OPI,2,
+B,723,,IND,AGE,1,"título no bloco Últimas em 2010 com estilo da Lusa; ""Ártico"" é também topónimo (AGE/RED/NOM)"
+B,734,,CON,OPI,2,
+B,739,,NOM,RED,1,título em Outros Destaques de Política; pode ser lapso da redação ou despacho da Lusa
+B,741,,OPI,CIT,3,
+B,742,,ESC,ERR,3,
+B,747,,CIT,NOM,2,
+B,748,,IND,RED,2,
+B,753,,OPI,RED,1,"artigo em /actualidade/economia/ no P3 sem assinatura; pode ser redação, opinião ou convidado"
+B,762,,PUB,OPI,3,
+B,764,,IND,RED,1,"manchete nas Últimas em 2010 misturando ""electricidade"" e ""afetados""; pode ser lapso da redação ou Lusa"
+B,773,,VID,NOM,2,
+B,774,,OPI,NOM,2,
+B,783,,OPI,BRA,1,etiqueta de profissão de colunista brasileiro (Thiago Rodrigues) no índice de Opinião; fronteira BRA/OPI/SER
+C,6,,RED,OUT,2,
+C,7,,RED,OPI,3,
+C,15,,OUT,RED,3,
+C,19,,OUT,OPI,3,
+C,21,,OUT,RED,2,
+C,22,,OUT,LEI,3,
+C,25,,OPI,RED,2,
+C,32,,OUT,FIX,3,
+C,46,,OUT,FIX,3,
+C,48,,RED,OUT,2,
+C,53,,OUT,RED,3,
+C,56,,OUT,RED,3,
+C,58,,OUT,LEI,2,
+C,62,,LEI,FIX,3,
+C,77,,OUT,RED,3,
+C,80,,OUT,NOM,2,
+C,81,,OUT,BLO,1,"chamada de blogue/exposição no bloco de blogues; pode ser BLO, NOM ou OUT"
+C,95,,OUT,FIX,3,
+C,96,,RED,OPI,1,texto narrativo sobre finais do Europeu na capa; pode ser crónica ou redação
+C,101,,OUT,RED,2,
+C,119,,OUT,RED,3,
+C,120,,OUT,RED,1,"texto biográfico sobre Steve Jobs em página de 2011; pode ser editorial, citação ou leitor"
+C,125,,RED,OUT,3,
+C,130,,OUT,FIX,3,
+C,133,,OUT,OPI,1,"relato na primeira pessoa em Aventura Creoula; pode ser blogue, testemunho ou entrevista"
+C,142,,OUT,RED,2,
+C,145,,OUT,RED,3,
+C,150,,RED,OUT,2,
+C,159,,OUT,RED,3,
+C,166,,RED,FIX,3,
+C,175,,OUT,RED,3,

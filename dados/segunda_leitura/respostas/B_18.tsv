@@ -1,0 +1,40 @@
+B681	SER	3	
+B682	OPI	3	
+B683	RED	1	notícia assinada por Liliana Borges; "Central Termoelétrica de Sines" pode ser nome próprio ou lapso (RED/NOM)
+B684	OPI	3	
+B685	AGE	1	notícia económica em julho de 2010 sem assinatura; estilo de despacho da Lusa, pode ser AGE ou RED
+B686	AGN	2	
+B687	VID	3	
+B688	VID	3	
+B689	OPI	3	
+B690	LEI	3	
+B691	BRA	3	
+B692	RED	2	
+B693	AO	3	
+B694	AGE	3	
+B695	ESC	3	
+B696	SER	3	
+B697	VID	3	
+B698	OPI	3	
+B699	RED	3	
+B700	OPI	3	
+B701	OPI	3	
+B702	AGE	3	
+B703	NOM	3	
+B704	OPI	1	ensaio histórico no centenário de Orpheu no Ípsilon sem assinatura; pode ser OPI ou CON
+B705	RED	1	título económico nas Últimas; pode ser lapso da redação ou despacho da Lusa
+B706	OPI	3	
+B707	OPI	3	
+B708	ESC	3	
+B709	ESC	3	
+B710	OPI	3	
+B711	AO	3	
+B712	AGE	1	título no bloco Últimas em abril de 2011 com estilo da Lusa; pode ser AGE ou RED
+B713	VID	3	
+B714	CON	3	
+B715	RED	3	
+B716	AGE	3	
+B717	VID	3	
+B718	AGE	1	notícia cultural no P3 com estilo típico de despacho da Lusa; sem assinatura pode ser RED
+B719	NOM	3	
+B720	AGE	1	notícia judicial regional sobre Monchique em estilo de despacho da Lusa; sem assinatura pode ser RED

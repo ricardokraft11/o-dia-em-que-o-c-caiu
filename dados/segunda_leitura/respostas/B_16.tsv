@@ -1,0 +1,40 @@
+B601	RED	3	
+B602	OPI	3	
+B603	OPI	3	
+B604	AGE	3	
+B605	OPI	3	
+B606	VID	3	
+B607	ESC	3	
+B608	LEI	3	
+B609	OPI	3	
+B610	AGE	1	título e entrada de notícia económica com "eletricidade" e "elétricos" sem assinatura; pode ser Lusa ou redação
+B611	VID	3	
+B612	VID	3	
+B613	LEI	3	
+B614	AGE	1	notícia local de Viana do Castelo com fala entre aspas em estilo da Lusa; pode ser AGE, CIT ou RED
+B615	VID	3	
+B616	SER	2	
+B617	RED	1	manchete de economia na capa do Público em junho de 2010; pode ser lapso da redação ou despacho da Lusa
+B618	VID	3	
+B619	AO	3	
+B620	VID	3	
+B621	RED	2	
+B622	OPI	3	
+B623	OPI	2	
+B624	AGE	1	título cultural nas Últimas; pode ser despacho da Lusa ou lapso da redação
+B625	NOM	2	
+B626	OPI	2	
+B627	OPI	3	
+B628	OPI	3	
+B629	SER	3	
+B630	OPI	3	
+B631	OPI	3	
+B632	OPI	3	
+B633	OPI	3	
+B634	AGN	3	
+B635	VID	3	
+B636	OPI	3	
+B637	OPI	3	
+B638	CON	1	notícia de golfe no Público sem assinatura; provável parceria com FPG ou redação/Lusa
+B639	RED	1	título económico nas Últimas; pode ser lapso da redação ou despacho da Lusa
+B640	AGN	3	

@@ -1,0 +1,27 @@
+par,A,B,lidos,certos,taxa,wilson,leitura
+holanda,Holanda,Países Baixos,20,20,1.00,0.84 a 1.00,1.ª
+neerlandes,holandês,neerlandês,20,20,1.00,0.84 a 1.00,1.ª
+kiev,Kiev,Kyiv,20,19,0.95,0.76 a 0.99,1.ª
+birmania,Birmânia,Myanmar,20,19,0.95,0.76 a 0.99,1.ª
+deficientes,deficientes,pessoas com deficiência,20,20,1.00,0.84 a 1.00,"3.ª, depois de corrigir"
+orgulhogay,orgulho gay,orgulho LGBT,20,20,1.00,0.84 a 1.00,1.ª
+transexual,transexual,transgénero,20,20,1.00,0.84 a 1.00,"2.ª, depois de corrigir"
+indios2,índios,indígenas,20,19,0.95,0.76 a 0.99,"2.ª, depois de corrigir"
+ilegais,imigrantes ilegais,imigrantes em situação irregular,20,20,1.00,0.84 a 1.00,"3.ª, depois de corrigir"
+semabrigo,os sem-abrigo,pessoas em situação de sem-abrigo,20,20,1.00,0.84 a 1.00,1.ª
+funcpublicos,funcionários públicos,trabalhadores da função pública,20,20,1.00,0.84 a 1.00,"2.ª, depois de corrigir"
+colaboradores,trabalhadores,colaboradores,20,18,0.90,0.70 a 0.97,"2.ª, depois de corrigir"
+pedofilia,pedofilia,abuso sexual de menores,20,20,1.00,0.84 a 1.00,"2.ª, depois de corrigir"
+animais,animais de estimação,animais de companhia,20,19,0.95,0.76 a 0.99,1.ª
+crise_clima,alterações climáticas,crise climática,20,19,0.95,0.76 a 0.99,"2.ª, depois de corrigir"
+incendios,incêndios florestais,incêndios rurais,20,20,1.00,0.84 a 1.00,"3.ª, depois de corrigir"
+daesh,Estado Islâmico,Daesh,20,20,1.00,0.84 a 1.00,1.ª
+mpox,varíola dos macacos,mpox,20,20,1.00,0.84 a 1.00,1.ª
+eutanasia,eutanásia,morte medicamente assistida,20,19,0.95,0.76 a 0.99,1.ª
+penalty,penalty,penálti,20,20,1.00,0.84 a 1.00,1.ª
+derbi,derby,dérbi,20,20,1.00,0.84 a 1.00,"3.ª, depois de corrigir"
+videoarbitro,videoárbitro,VAR,20,20,1.00,0.84 a 1.00,"2.ª, depois de corrigir"
+internet,Internet,internet,20,20,1.00,0.84 a 1.00,1.ª
+drone,avião não tripulado,drone,20,19,0.95,0.76 a 0.99,1.ª
+fakenews,notícias falsas,fake news,20,19,0.95,0.76 a 0.99,1.ª
+TODOS,,,500,490,0.980,0.964 a 0.989,

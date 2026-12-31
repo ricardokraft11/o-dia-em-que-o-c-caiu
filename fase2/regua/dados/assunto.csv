@@ -1,0 +1,24 @@
+par,assunto,periodo,trechos,B,parte_B,wilson
+pedofilia,Igreja,2006-2010,250,27,0.108,0.075 a 0.153
+pedofilia,Igreja,2011-2014,200,48,0.240,0.186 a 0.304
+pedofilia,Igreja,2015-2018,158,58,0.367,0.296 a 0.445
+pedofilia,Igreja,2019-2021,59,34,0.576,0.449 a 0.694
+pedofilia,Igreja,2022-2024,103,86,0.835,0.751 a 0.894
+pedofilia,sem Igreja,2006-2010,274,89,0.325,0.272 a 0.382
+pedofilia,sem Igreja,2011-2014,404,208,0.515,0.466 a 0.563
+pedofilia,sem Igreja,2015-2018,552,383,0.694,0.654 a 0.731
+pedofilia,sem Igreja,2019-2021,156,120,0.769,0.697 a 0.828
+pedofilia,sem Igreja,2022-2024,124,97,0.782,0.702 a 0.846
+colaboradores,"despedir, dispensar, greve",2006-2015,1122,36,0.032,0.023 a 0.044
+colaboradores,"despedir, dispensar, greve",2016-2024,611,20,0.033,0.021 a 0.050
+colaboradores,"contratar, recrutar",2006-2015,218,31,0.142,0.102 a 0.195
+colaboradores,"contratar, recrutar",2016-2024,200,39,0.195,0.146 a 0.255
+daesh,"França, Paris",2014-2014,138,0,0.000,0.000 a 0.027
+daesh,"França, Paris",2015-2015,376,35,0.093,0.068 a 0.127
+daesh,"França, Paris",2016-2017,229,119,0.520,0.455 a 0.584
+ilegais,Portugal,2006-2012,49,2,0.041,0.011 a 0.137
+ilegais,Portugal,2013-2018,52,2,0.038,0.011 a 0.130
+ilegais,Portugal,2019-2024,17,2,0.118,0.033 a 0.343
+deficientes,apoios e dinheiro,2006-2013,81,13,0.160,0.096 a 0.255
+deficientes,apoios e dinheiro,2014-2018,105,42,0.400,0.311 a 0.496
+deficientes,apoios e dinheiro,2019-2024,40,27,0.675,0.520 a 0.799

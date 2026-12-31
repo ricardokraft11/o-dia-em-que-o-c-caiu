@@ -1,0 +1,9 @@
+__pycache__/
+*.log
+*.sqlite*
+dados/bruto/
+publicar/
+publicar.novo/
+provas/
+local.json
+fase2/regua/je/

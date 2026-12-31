@@ -1,0 +1,169 @@
+par,casa,forma,lado,capturas,excertos,ocorrencias_vistas,em_frase,parte_em_frase
+kiev,publico,Kiev,a,89488,100,147,139,0.946
+kiev,publico,Kyiv,b,1834,100,113,78,0.690
+kiev,dn,Kiev,a,257838,100,140,132,0.943
+kiev,dn,Kyiv,b,1605,100,122,97,0.795
+kiev,jn,Kiev,a,226201,100,148,124,0.838
+kiev,jn,Kyiv,b,766,100,93,73,0.785
+kiev,record,Kiev,a,90617,100,168,125,0.744
+kiev,record,Kyiv,b,465,100,107,82,0.766
+kiev,rr,Kiev,a,508840,100,168,150,0.893
+kiev,rr,Kyiv,b,2515,100,121,113,0.934
+kiev,observador,Kiev,a,176916,100,143,140,0.979
+kiev,observador,Kyiv,b,4963,100,21,18,0.857
+holanda,publico,Holanda,a,245155,100,158,123,0.778
+holanda,publico,Países Baixos,b,40952,100,139,115,0.827
+holanda,dn,Holanda,a,257686,100,133,114,0.857
+holanda,dn,Países Baixos,b,70885,100,143,120,0.839
+holanda,jn,Holanda,a,153177,100,196,170,0.867
+holanda,jn,Países Baixos,b,40426,100,147,131,0.891
+holanda,record,Holanda,a,273185,100,132,77,0.583
+holanda,record,Países Baixos,b,2579,100,140,122,0.871
+holanda,rr,Holanda,a,141846,100,167,156,0.934
+holanda,rr,Países Baixos,b,61615,100,122,116,0.951
+holanda,observador,Holanda,a,305142,100,185,141,0.762
+holanda,observador,Países Baixos,b,88044,100,161,140,0.870
+qatar,publico,Qatar,a,83150,100,193,161,0.834
+qatar,publico,Catar,b,1538,100,98,90,0.918
+qatar,dn,Qatar,a,124324,100,186,160,0.860
+qatar,dn,Catar,b,22352,100,157,153,0.975
+qatar,jn,Qatar,a,42689,100,196,174,0.888
+qatar,jn,Catar,b,52039,100,174,145,0.833
+qatar,record,Qatar,a,117962,100,193,150,0.777
+qatar,record,Catar,b,838,100,105,97,0.924
+qatar,rr,Qatar,a,335678,100,196,173,0.883
+qatar,rr,Catar,b,9155,100,150,147,0.980
+qatar,observador,Qatar,a,134569,100,219,196,0.895
+qatar,observador,Catar,b,5686,100,98,85,0.867
+birmania,publico,Birmânia,a,38075,100,198,145,0.732
+birmania,publico,Myanmar,b,5466,100,120,92,0.767
+birmania,dn,Birmânia,a,31984,100,162,150,0.926
+birmania,dn,Myanmar,b,25736,100,166,142,0.855
+birmania,jn,Birmânia,a,4536,100,140,109,0.779
+birmania,jn,Myanmar,b,15399,100,217,184,0.848
+birmania,record,Birmânia,a,2120,100,100,100,1.000
+birmania,record,Myanmar,b,1025,100,108,80,0.741
+birmania,rr,Birmânia,a,15435,100,174,161,0.925
+birmania,rr,Myanmar,b,102954,100,266,214,0.805
+birmania,observador,Birmânia,a,19312,100,251,159,0.633
+birmania,observador,Myanmar,b,37034,100,295,133,0.451
+daesh,publico,Estado Islâmico,a,297935,100,252,178,0.706
+daesh,publico,Daesh,b,56792,100,161,150,0.932
+daesh,dn,Estado Islâmico,a,446300,100,145,143,0.986
+daesh,dn,Daesh,b,35149,100,132,129,0.977
+daesh,jn,Estado Islâmico,a,99894,100,70,67,0.957
+daesh,jn,Daesh,b,7890,100,131,117,0.893
+daesh,record,Estado Islâmico,a,5284,100,147,144,0.980
+daesh,record,Daesh,b,181,100,116,115,0.991
+daesh,rr,Estado Islâmico,a,404331,100,204,202,0.990
+daesh,rr,Daesh,b,7507,100,146,142,0.973
+daesh,observador,Estado Islâmico,a,367954,100,247,173,0.700
+daesh,observador,Daesh,b,65449,100,124,120,0.968
+drone,publico,avião não tripulado,a,949,87,76,72,0.947
+drone,publico,drone,b,41057,100,158,149,0.943
+drone,dn,avião não tripulado,a,1841,100,59,57,0.966
+drone,dn,drone,b,84626,100,158,152,0.962
+drone,jn,avião não tripulado,a,432,100,87,87,1.000
+drone,jn,drone,b,86302,100,194,185,0.954
+drone,record,avião não tripulado,a,4,2,0,0,
+drone,record,drone,b,17506,100,158,156,0.987
+drone,rr,avião não tripulado,a,225,94,73,73,1.000
+drone,rr,drone,b,106936,100,194,186,0.959
+drone,observador,avião não tripulado,a,1034,66,54,54,1.000
+drone,observador,drone,b,157089,100,172,169,0.983
+hacker,publico,pirata informático,a,2301,100,104,96,0.923
+hacker,publico,hacker,b,16715,100,151,138,0.914
+hacker,dn,pirata informático,a,13176,100,106,93,0.877
+hacker,dn,hacker,b,55525,100,157,139,0.885
+hacker,jn,pirata informático,a,4377,100,111,110,0.991
+hacker,jn,hacker,b,45902,100,160,129,0.806
+hacker,record,pirata informático,a,3640,100,105,104,0.990
+hacker,record,hacker,b,35422,100,195,158,0.810
+hacker,rr,pirata informático,a,3041,100,104,103,0.990
+hacker,rr,hacker,b,6411,100,107,94,0.879
+hacker,observador,pirata informático,a,5058,100,100,99,0.990
+hacker,observador,hacker,b,58803,100,131,113,0.863
+clima,publico,aquecimento global,a,74898,100,145,115,0.793
+clima,publico,alterações climáticas,b,334540,100,166,120,0.723
+clima,dn,aquecimento global,a,75928,100,140,128,0.914
+clima,dn,alterações climáticas,b,262462,100,143,137,0.958
+clima,jn,aquecimento global,a,33054,100,148,139,0.939
+clima,jn,alterações climáticas,b,88074,100,149,130,0.872
+clima,record,aquecimento global,a,588,100,103,100,0.971
+clima,record,alterações climáticas,b,2322,100,123,70,0.569
+clima,rr,aquecimento global,a,39556,100,138,136,0.986
+clima,rr,alterações climáticas,b,244307,100,155,148,0.955
+clima,observador,aquecimento global,a,107967,100,170,128,0.753
+clima,observador,alterações climáticas,b,416554,100,186,133,0.715
+covid,publico,coronavírus,a,870680,100,196,129,0.658
+covid,publico,covid-19,b,1273184,100,189,121,0.640
+covid,dn,coronavírus,a,369419,100,143,110,0.769
+covid,dn,covid-19,b,1719896,100,149,105,0.705
+covid,jn,coronavírus,a,314098,100,189,148,0.783
+covid,jn,covid-19,b,956841,100,203,165,0.813
+covid,record,coronavírus,a,133029,100,224,147,0.656
+covid,record,covid-19,b,75974,100,178,151,0.848
+covid,rr,coronavírus,a,3369955,100,181,113,0.624
+covid,rr,covid-19,b,1508177,100,245,210,0.857
+covid,observador,coronavírus,a,1699633,100,221,67,0.303
+covid,observador,covid-19,b,1338278,100,147,133,0.905
+champions,publico,Liga dos Campeões,a,206165,100,154,108,0.701
+champions,publico,Champions,b,119005,100,138,131,0.949
+champions,dn,Liga dos Campeões,a,402943,100,149,129,0.866
+champions,dn,Champions,b,323879,100,124,114,0.919
+champions,jn,Liga dos Campeões,a,222379,100,126,56,0.444
+champions,jn,Champions,b,281293,100,133,111,0.835
+champions,record,Liga dos Campeões,a,3460722,100,157,106,0.675
+champions,record,Champions,b,1100501,100,157,142,0.904
+champions,rr,Liga dos Campeões,a,252279,100,152,129,0.849
+champions,rr,Champions,b,243603,100,122,116,0.951
+champions,observador,Liga dos Campeões,a,477714,100,177,111,0.627
+champions,observador,Champions,b,243181,100,122,111,0.910
+blogue,publico,blog,a,10963,100,150,139,0.927
+blogue,publico,blogue,b,259839,100,97,81,0.835
+blogue,dn,blog,a,13725,100,81,76,0.938
+blogue,dn,blogue,b,52011,100,79,16,0.203
+blogue,jn,blog,a,10410,100,147,106,0.721
+blogue,jn,blogue,b,105120,100,20,12,0.600
+blogue,record,blog,a,81958,100,126,104,0.825
+blogue,record,blogue,b,13367,100,161,126,0.783
+blogue,rr,blog,a,1797047,100,177,174,0.983
+blogue,rr,blogue,b,15421,100,129,125,0.969
+blogue,observador,blog,a,25486,100,102,100,0.980
+blogue,observador,blogue,b,65372,100,61,59,0.967
+incendios,publico,incêndios florestais,a,121130,100,126,60,0.476
+incendios,publico,incêndios rurais,b,6399,100,123,123,1.000
+incendios,dn,incêndios florestais,a,53700,100,131,115,0.878
+incendios,dn,incêndios rurais,b,8429,100,128,128,1.000
+incendios,jn,incêndios florestais,a,37006,100,128,118,0.922
+incendios,jn,incêndios rurais,b,5849,100,136,133,0.978
+incendios,record,incêndios florestais,a,2714,100,108,105,0.972
+incendios,record,incêndios rurais,b,36,34,34,34,1.000
+incendios,rr,incêndios florestais,a,22771,100,118,116,0.983
+incendios,rr,incêndios rurais,b,6866,100,154,151,0.981
+incendios,observador,incêndios florestais,a,36715,100,142,140,0.986
+incendios,observador,incêndios rurais,b,12969,100,147,144,0.980
+penalti,publico,grande penalidade,a,39893,100,128,123,0.961
+penalti,publico,penálti,b,105149,100,138,136,0.986
+penalti,dn,grande penalidade,a,34309,100,141,121,0.858
+penalti,dn,penálti,b,154934,100,128,122,0.953
+penalti,jn,grande penalidade,a,32926,100,130,121,0.931
+penalti,jn,penálti,b,83723,100,134,131,0.978
+penalti,record,grande penalidade,a,90936,100,97,91,0.938
+penalti,record,penálti,b,608619,100,144,143,0.993
+penalti,rr,grande penalidade,a,22805,100,139,139,1.000
+penalti,rr,penálti,b,105525,100,165,141,0.855
+penalti,observador,grande penalidade,a,29688,100,155,155,1.000
+penalti,observador,penálti,b,153663,100,183,166,0.907
+fakenews,publico,notícias falsas,a,22756,100,156,145,0.929
+fakenews,publico,fake news,b,17765,100,162,154,0.951
+fakenews,dn,notícias falsas,a,53836,100,136,133,0.978
+fakenews,dn,fake news,b,1235980,100,157,115,0.732
+fakenews,jn,notícias falsas,a,16944,100,170,157,0.924
+fakenews,jn,fake news,b,22892,100,138,126,0.913
+fakenews,record,notícias falsas,a,1480,100,114,110,0.965
+fakenews,record,fake news,b,5947,100,126,103,0.817
+fakenews,rr,notícias falsas,a,12229,100,141,141,1.000
+fakenews,rr,fake news,b,28564,100,185,172,0.930
+fakenews,observador,notícias falsas,a,47863,100,144,142,0.986
+fakenews,observador,fake news,b,432889,100,140,131,0.936

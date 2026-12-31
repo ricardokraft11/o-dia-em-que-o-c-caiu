@@ -1,0 +1,14 @@
+i escrito ao abrigo do Acordo 244 116 140 20100326 20151210 53 339 1651
+visao escrito ao abrigo do Acordo 109 0 109 20100610 20150516 65 78 857
+sapo escrito ao abrigo do Acordo 35 0 7 20130126 20171220 4 75 419
+lusa escrito ao abrigo do Acordo 32 0 32 20100326 20110120 3 32 588
+expresso escrito ao abrigo do Acordo 2 0 0 20100810 20100810 0 6 2451
+cm segundo a antiga ortografia 3   20130321 20131005 | https://cmjornal.xl.pt/imprimir.aspx?channelid=00000093-0000-0000-0000-000000000093&conten
+dinheirovivo segundo a antiga ortografia 3   20120122 20120129 | https://dinheirovivo.pt/imprimir/cieco029932.html
+dn segundo a antiga ortografia 3   20200726 20200818 | https://dn.pt/default.aspx
+expresso segundo a antiga ortografia 1   20230918 20230918 | https://expresso.pt/opiniao/2023-09-18-o-ps-e-a-arte-de-parlapatear-dcefb128
+jeconomico segundo a antiga ortografia 18   20170210 20260914 | https://jornaleconomico.sapo.pt/noticias/dilema-da-direita-francesa-121056
+jn segundo a antiga ortografia 1   20190130 20190130 | https://jn.pt/?referrer=www.globalimagens.pt
+observador segundo a antiga ortografia 2   20160115 20250101 | https://observador.pt/2016/01/15/miguel-pinheiro-sera-diretor-do-observador
+record segundo a antiga ortografia 1   20180413 20180413 | https://record.pt//opiniao/cronistas/rui-santos/detalhe/a-cartilha-e-os-cartilheiros.html
+[(('201509', 'ionline.pt'), 28), (('201509', 'ionline.pt/artigos'), 6), (('201510', 'ionline.pt'), 17), (('201510', 'ionline.pt/artigo'), 12), (('201511', 'ionline.pt'), 210), (('201511', 'ionline.pt/artigo'), 27), (('201511', 'ionline.pt/artigos'), 10), (('201512', 'ionline.pt'), 579), (('201512', 'ionline.pt/artigo'), 28), (('201512', 'ionline.pt/artigos'), 21), (('201601', 'ionline.pt'), 460), (('201601', 'ionline.pt/artigo'), 1), (('201602', 'ionline.pt'), 25), (('201602', 'ionline.pt/artigo'), 29), (('201603', 'ionline.pt'), 17), (('201603', 'ionline.pt/artigo'), 7)]

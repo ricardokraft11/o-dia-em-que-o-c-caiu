@@ -1,0 +1,80 @@
+páginas com duas ou mais palavras sensíveis: 105933; com as duas grafias: 22321 (21.1%)
+  abola        antes 1% de 999 | primeiro ano 24% de 345 | depois 18% de 1783
+  aeiou        antes 8% de 612 | primeiro ano 17% de 108 | depois 9% de 942
+  be           antes 7% de 216 | depois 21% de 232
+  bportugal    antes 2% de 74 | depois 2% de 371
+  cds          antes 26% de 216 | depois 28% de 135
+  ciberduvidas antes 23% de 102 | primeiro ano 20% de 20 | depois 15% de 672
+  cm           antes 9% de 1472 | primeiro ano 17% de 217 | depois 21% de 1991
+  cmlisboa     antes 7% de 662 | depois 16% de 628
+  cmporto      antes 5% de 274 | primeiro ano 86% de 116 | depois 22% de 158
+  dinheirovivo antes 0% de 76 | primeiro ano 59% de 243 | depois 33% de 872
+  dn           antes 23% de 1440 | primeiro ano 40% de 449 | depois 36% de 2906
+  dre          antes 7% de 182 | depois 7% de 116
+  economico    sem virada 14% de 3504
+  expresso     antes 20% de 768 | primeiro ano 76% de 734 | depois 34% de 2573
+  financas     antes 3% de 152 | depois 19% de 76
+  governo      antes 1% de 420 | primeiro ano 63% de 84 | depois 5% de 736
+  i            antes 36% de 1975 | primeiro ano 26% de 460 | depois 9% de 831
+  infopedia    antes 0% de 128 | primeiro ano 32% de 25 | depois 7% de 220
+  jangola      sem virada 4% de 2064
+  jeconomico   antes 1% de 385 | primeiro ano 14% de 302 | depois 39% de 2330
+  jn           antes 9% de 1384 | primeiro ano 59% de 567 | depois 20% de 2456
+  lusa         antes 0% de 242 | primeiro ano 34% de 279 | depois 12% de 1707
+  minedu       antes 2% de 252 | depois 1% de 330
+  negocios     antes 20% de 4363 | primeiro ano 14% de 660 | depois 16% de 572
+  nm           sem virada 13% de 1280
+  observador   sem virada 49% de 2527
+  ojogo        antes 12% de 335 | primeiro ano 15% de 274 | depois 5% de 1863
+  p3           sem virada 7% de 1066
+  parlamento   antes 0% de 98 | primeiro ano 14% de 27 | depois 14% de 642
+  pcp          sem virada 17% de 485
+  portoeditora antes 2% de 228 | primeiro ano 1% de 94 | depois 12% de 288
+  presidencia  antes 1% de 139 | primeiro ano 9% de 31 | depois 9% de 278
+  priberam     sem virada 55% de 599
+  ps           antes 15% de 265 | primeiro ano 78% de 89 | depois 11% de 231
+  psd          antes 3% de 59 | depois 17% de 145
+  publico      sem virada 8% de 7280
+  record       antes 6% de 750 | primeiro ano 50% de 798 | depois 12% de 3020
+  rr           antes 15% de 2378 | primeiro ano 68% de 584 | depois 23% de 1262
+  rtp          antes 19% de 652 | primeiro ano 51% de 404 | depois 28% de 1775
+  sabado       antes 40% de 2439 | primeiro ano 33% de 704 | depois 24% de 346
+  sapo         antes 13% de 393 | primeiro ano 31% de 143 | depois 38% de 944
+  sicn         antes 31% de 982 | primeiro ano 30% de 231 | depois 20% de 2358
+  sol          antes 11% de 2592 | primeiro ano 27% de 432 | depois 7% de 1208
+  tsf          antes 8% de 1460 | primeiro ano 45% de 220 | depois 18% de 2066
+  tvi          antes 15% de 1104 | primeiro ano 51% de 396 | depois 11% de 1957
+  ua           antes 0% de 236 | depois 13% de 274
+  uc           antes 5% de 91 | depois 18% de 301
+  ulisboa      antes 1% de 110 | depois 11% de 633
+  uminho       antes 2% de 192 | depois 20% de 142
+  unl          antes 5% de 80 | primeiro ano 5% de 40 | depois 30% de 172
+  uporto       antes 0% de 261 | depois 23% de 253
+  visao        antes 18% de 501 | primeiro ano 66% de 741 | depois 29% de 2616
+## sabado grafia nova antes da virada: 1538 com Record ao lado: 416
+      20121116 Deus” 04. Desporto Ricardo Gomes de regresso ao Vasco da Gama 05. Desporto Os segredos da coleção CR7 Imagens do dia 16.11.2012 O artista Chen Forng-s https://sabado.pt/
+      20110102 staurantes Na Revista principais notícias da rede cofina media digital AVES-OLHANENSE, em direto Fernando Mira: «Em Alvalade para ganhar» Nuno Gomes f https://sabado.pt/
+      20170506 -Bastia, 3-0 (2.ª parte) •Barcelona-Villarreal, 0-0 (1.ª parte) •P. Ferreira-Feirense, em direto •Final do playoff: Sp. Espinho-Benfica, em direto •Co https://sabado.pt/
+      20120326 ba sabe o que pensou» Londres'2012: Alpinista vai subir o Evereste MAN. UNITED-FULHAM, em direto João Rodrigues é 12.º em Cadiz Vídeo: "Resultados da  https://sabado.pt/blogues/blog-de-direita.aspx
+      20181208  vida •Conheça o onze do Benfica para a partida frente ao Vitória de Setúbal •Despiste de trator provoca um morto em Chaves •Dez pessoas vítimas de in https://sabado.pt/a-sabado/detalhe/contactos?ref=geral_footer_hp
+      20181128 o •PSV-Barcelona, em direto •FC Porto-Schalke 04, 0-0 (1.ª parte] •Paris SG-Liverpool, em direto •Acidente/Borba: Autarca de Vila Viçosa também descon https://sabado.pt/a-sabado/detalhe/estatuto-editorial?ref=geral_footer_pesquisa
+      20181115 ireito penal alemão (Karl Binding) e de um psiquiatra (Alfred Hoche), defende a eutanásia ativa voluntária para pessoas com doenças terminais em grand https://sabado.pt/ciencia---saude/detalhe/jose-manuel-jara-dez-razoes-para-rejei
+      20180720 é é velho conhecido de Cintra •Presidente da Nicarágua acusa bispos de "conspiração" e de atuarem como "golpistas" •Óbito/João Semedo: Louçã acredita  https://sabado.pt/
+## negocios grafia nova antes da virada: 1152 com Record ao lado: 2
+      20161118  TV OE2017: Imóveis afetos ao comércio de fora do adicional ao IMI 12:50 Negócios TV CGD: Injeção pública no banco ocorre em 2017 12:19 Negócios TV Má https://jornaldenegocios.pt/multimedia/negocios-tv
+      20140912 ma. No final daquela que foi a última reunião no âmbito do período de consulta pública do anteprojeto da Comissão de Reforma do IRS, o secretário de E https://jornaldenegocios.pt/economia/impostos/irs/reforma_do_irs/detalhe/silva_p
+      20180611 recupera a tempo e integra equipa da Polónia Sporting passa de clube mais representado na Seleção a... ausente Presidente da Federação Francesa impedi https://jornaldenegocios.pt/
+      20161106 s para a promoção do investimento, tendo em vista aumentar a produtividade e valorizar os fatores de produção. "Um pouco por todo o país, o primeiro-m https://jornaldenegocios.pt/economia/politica/detalhe/costa-inicia-periplo-de-va
+      20180915 as vence ao sprint na montanha; Yates pode preparar a festa Watford-Manchester United, em direto P. Ferreira-Aves, 0-0 Benfica-Rio Ave, em direto: con https://jornaldenegocios.pt/
+      20180719 grama e as inscrições estão disponíveis em https://academy.autonoma.pt/. Dia Nacional das Coletividades Comemora-se, no próximo dia 9 de junho, o Dia  https://jornaldenegocios.pt/opiniao/colunistas/economia-social/detalhe/empresa-s
+      20180817 o-ministro indiano Atal Bihari Vajpayee morre aos 93 anos Paulo Bento anunciado como novo selecionador de futebol da Coreia do Sul Um morto e 140 feri https://jornaldenegocios.pt//pesquisa
+      20180623 e frente à Suécia e fica mais perto dos oitavos de final Padre que deu bofetada a bebé em batizado obrigado a reformar-se António Costa festeja este s https://jornaldenegocios.pt/economia/detalhe/mapa-saiba-quais-sao-os-municipios-
+## cm grafia nova antes da virada: 175 com Record ao lado: 1
+      20110304 udanÃ§as curriculares no ensino bÃ¡sico(...) NÂº de votos () ComentÃ¡rios(0) GNR apreende objetos furtados O nÃºcleo de InvestigaÃ§Ã£o Criminal do Des https://cmjornal.xl.pt/noticias/ultima-hora
+      20121017 clube de economias de mercado só fiquem a Turquia e o México. A tragédia da estratégia de rutura do Governo é que assenta na diabolização ou esquecime https://cmjornal.xl.pt/imprimir.aspx?channelid=00000093-0000-0000-0000-000000000
+      20101206 e ao colapso do financiamento da economia, para sequer apresentar o seu modelo liberal de rutura com o consenso de matriz social-democrata em que vive https://cmjornal.xl.pt/imprimir.aspx?channelid=00000093-0000-0000-0000-000000000
+      20110911 Ã£o para a ComissÃ£o Nacional Inglaterra: Resultados e marcadores BEIRA-MAR-U. LEIRIA, em direto Seguro vence eleiÃ§Ã£o para a ComissÃ£o Nacional com  https://cmjornal.xl.pt/
+      20110227 ona trabalha... em dia de folga Inglaterra: Resultados e marcadores BENFICA-MARÃ�TIMO, em direto Udinese rebenta com a escala Passos Coelho: PSD prepa https://cmjornal.xl.pt/noticias/ultima-hora
+      20120802 com ventos violentos e chuvas fortes, provocando a morte a seis pessoas e a paralisia das atividades (...) Nº de votos () Roberto Carlos pendura as bo https://cmjornal.xl.pt/noticias/ultima-hora
+      20120401 por isso necessariamente ainda não definitiva, é já possível concluir que, a nosso ver, o projeto de alteração ao mapa judiciário que o Ministério da  https://cmjornal.xl.pt/imprimir.aspx?channelid=00000093-0000-0000-0000-000000000
+      20120928 ue está na expectativa de haver um recuo do ministério e que sejam transferidas verbas do atual quadro comunitário, em vez do Orçamento do Estado. O a https://cmjornal.xl.pt/imprimir.aspx?channelid=d05f6471-4fc1-4bb2-9572-06c9a5d23
